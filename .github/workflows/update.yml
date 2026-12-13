@@ -1,0 +1,27 @@
+name: Update TV
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python build.py
+      - name: Save results
+        run: |
+          git config user.name "tv-bot"
+          git config user.email "tv-bot@users.noreply.github.com"
+          git add -A -- . ':!problems.txt'
+          git commit -m "Daily update" || exit 0
+          git push
+      - name: Alert if the guide broke
+        run: |
+          if [ -s problems.txt ]; then cat problems.txt; exit 1; fi
