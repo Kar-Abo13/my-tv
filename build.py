@@ -149,7 +149,7 @@ def main():
     repo = os.environ.get("GITHUB_REPOSITORY", "USER/REPO")
     guide_url = "https://raw.githubusercontent.com/%s/main/guide.xml" % repo
     lines = ['#EXTM3U x-tvg-url="%s"' % guide_url]
-    new_state, report, problems = {}, [], []
+    new_state, report, problems, cand_lines = {}, [], [], []
 
     for ch in channels:
         name = ch["name"]
@@ -160,6 +160,9 @@ def main():
                 seen.add(c["url"])
                 unique.append(c)
         cfg_first = ch["streams"][0]
+        cand_lines.append("== " + name)
+        for c in unique:
+            cand_lines.append("   %s %s" % ("[yours]" if c["url"] in ch["streams"] else "[iptv-org]", c["url"]))
         st = state.get(name, {})
         if st.get("cfg") != cfg_first:
             st = {}
@@ -195,6 +198,8 @@ def main():
     with open("status.txt", "w", encoding="utf-8") as f:
         f.write("Last run: %s UTC\n" % NOW.strftime("%Y-%m-%d %H:%M"))
         f.write("\n".join(report) + "\n")
+    with open("candidates.txt", "w", encoding="utf-8") as f:
+        f.write("\n".join(cand_lines) + "\n")
     log("\n".join(report))
     if problems:
         with open("problems.txt", "w", encoding="utf-8") as f:
