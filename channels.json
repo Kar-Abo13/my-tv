@@ -1,0 +1,62 @@
+{
+  "epg_sources": [
+    "https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz",
+    "https://tinuva.github.io/epg/guides/za/dstv.com.epg.xml"
+  ],
+  "channels": [
+    {
+      "name": "ETVN (720p)",
+      "tvg_id": "etvNewsSport.za@SD",
+      "iptv_id": "etvNewsSport.za",
+      "group": "News",
+      "logo": "https://i.imgur.com/lXMzsNM.png",
+      "streams": ["https://origin2.afxp.telemedia.co.za/abr_kapang/enterepreneur/playlist.m3u8"],
+      "epg_names": ["etv news sport", "etv news and sport", "etv news", "etvn"]
+    },
+    {
+      "name": "SABC 1 (720p)",
+      "tvg_id": "SABC1.za@SD",
+      "iptv_id": "SABC1.za",
+      "group": "",
+      "logo": "https://i.imgur.com/G8OXWe4.png",
+      "streams": ["https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8"],
+      "epg_names": ["sabc 1 hd", "sabc 1", "sabc1"]
+    },
+    {
+      "name": "SABC 2",
+      "tvg_id": "SABC2.za@SD",
+      "iptv_id": "SABC2.za",
+      "group": "",
+      "logo": "https://i.imgur.com/rj6i9sn.png",
+      "streams": ["https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8"],
+      "epg_names": ["sabc 2 hd", "sabc 2", "sabc2"]
+    },
+    {
+      "name": "SABC 3 (576i)",
+      "tvg_id": "SABC3.za@SD",
+      "iptv_id": "SABC3.za",
+      "group": "",
+      "logo": "https://i.imgur.com/eEhLk1D.png",
+      "streams": ["https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8"],
+      "epg_names": ["sabc 3 hd", "sabc 3", "sabc3"]
+    },
+    {
+      "name": "SABC Lehae (1080p)",
+      "tvg_id": "SABCLehae.za@SD",
+      "iptv_id": "SABCLehae.za",
+      "group": "News",
+      "logo": "https://i.imgur.com/YhdnZHH.png",
+      "streams": ["https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8"],
+      "epg_names": ["sabc lehae", "lehae"]
+    },
+    {
+      "name": "SABC News (720p)",
+      "tvg_id": "SABCNews.za@SD",
+      "iptv_id": "SABCNews.za",
+      "group": "News",
+      "logo": "https://i.imgur.com/liLta8j.png",
+      "streams": ["https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8"],
+      "epg_names": ["sabc news hd", "sabc news", "sabc news channel"]
+    }
+  ]
+}
