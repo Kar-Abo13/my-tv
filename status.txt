@@ -1,0 +1,13 @@
+Last run: 2026-12-13 17:00 UTC
+ETVN (720p)            unconfirmed (1)  https://origin2.afxp.telemedia.co.za/abr_kapang/enterepreneur/playlist.m3u8
+SABC 1 (720p)          unconfirmed (1)  https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8
+SABC 2                 unconfirmed (1)  https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8
+SABC 3 (576i)          unconfirmed (1)  https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8
+SABC Lehae (1080p)     confirmed        https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8
+SABC News (720p)       confirmed        https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
+guide: ETVN (720p)            NO MATCH
+guide: SABC 1 (720p)          ok
+guide: SABC 2                 ok
+guide: SABC 3 (576i)          ok
+guide: SABC Lehae (1080p)     NO MATCH
+guide: SABC News (720p)       ok

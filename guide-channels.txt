@@ -1,0 +1,299 @@
+dstv.com.epg.xml | 101.dstv_com | M-Net
+dstv.com.epg.xml | 106.dstv_com | M Movies+
+dstv.com.epg.xml | 107.dstv_com | M Stars
+dstv.com.epg.xml | 108.dstv_com | M Legends
+dstv.com.epg.xml | 109.dstv_com | SWITCH’D ON 109
+dstv.com.epg.xml | 110.dstv_com | SWITCH’D ON 110
+dstv.com.epg.xml | 112.dstv_com | Studio Universal
+dstv.com.epg.xml | 113.dstv_com | MovieRoom
+dstv.com.epg.xml | 114.dstv_com | KIX
+dstv.com.epg.xml | 117.dstv_com | Universal TV
+dstv.com.epg.xml | 118.dstv_com | TeleMundo
+dstv.com.epg.xml | 120.dstv_com | BBC Brit
+dstv.com.epg.xml | 121.dstv_com | Discovery Channel
+dstv.com.epg.xml | 122.dstv_com | Comedy Central
+dstv.com.epg.xml | 124.dstv_com | Bravo
+dstv.com.epg.xml | 128.dstv_com | WWE Channel
+dstv.com.epg.xml | 130.dstv_com | MTV
+dstv.com.epg.xml | 133.dstv_com | Novelas+
+dstv.com.epg.xml | 134.dstv_com | BBC UKTV
+dstv.com.epg.xml | 135.dstv_com | TLC South Africa
+dstv.com.epg.xml | 136.dstv_com | Discovery Family
+dstv.com.epg.xml | 137.dstv_com | TNT Africa
+dstv.com.epg.xml | 138.dstv_com | eMovies
+dstv.com.epg.xml | 140.dstv_com | eMovies Extra
+dstv.com.epg.xml | 144.dstv_com | kykNET
+dstv.com.epg.xml | 145.dstv_com | kykNET & kie
+dstv.com.epg.xml | 146.dstv_com | kykNET NOU
+dstv.com.epg.xml | 147.dstv_com | VIA
+dstv.com.epg.xml | 148.dstv_com | KykNet Lekker
+dstv.com.epg.xml | 151.dstv_com | AfricaMagic Showcase
+dstv.com.epg.xml | 152.dstv_com | AfricaMagic Epic
+dstv.com.epg.xml | 154.dstv_com | AfricaMagic Family
+dstv.com.epg.xml | 155.dstv_com | Real Time
+dstv.com.epg.xml | 157.dstv_com | Moja Love
+dstv.com.epg.xml | 158.dstv_com | Moja 9.9
+dstv.com.epg.xml | 160.dstv_com | Star Khanya
+dstv.com.epg.xml | 161.dstv_com | Mzansi Magic
+dstv.com.epg.xml | 163.dstv_com | Wethu+
+dstv.com.epg.xml | 164.dstv_com | Mzansi Bioskop
+dstv.com.epg.xml | 166.dstv_com | Zee World
+dstv.com.epg.xml | 167.dstv_com | Star Life
+dstv.com.epg.xml | 168.dstv_com | ROK
+dstv.com.epg.xml | 169.dstv_com | Zee Zonke
+dstv.com.epg.xml | 171.dstv_com | Discovery ID
+dstv.com.epg.xml | 174.dstv_com | BBC Lifestyle
+dstv.com.epg.xml | 175.dstv_com | Food Network
+dstv.com.epg.xml | 176.dstv_com | The Home Channel
+dstv.com.epg.xml | 177.dstv_com | HGTV
+dstv.com.epg.xml | 179.dstv_com | Travel Channel
+dstv.com.epg.xml | 181.dstv_com | National Geographic
+dstv.com.epg.xml | 182.dstv_com | Nat Geo Wild
+dstv.com.epg.xml | 183.dstv_com | WildEarth
+dstv.com.epg.xml | 184.dstv_com | BBC Earth
+dstv.com.epg.xml | 185.dstv_com | Curiosity Channel
+dstv.com.epg.xml | 186.dstv_com | History
+dstv.com.epg.xml | 189.dstv_com | IGNITION
+dstv.com.epg.xml | 190.dstv_com | Spice TV
+dstv.com.epg.xml | 191.dstv_com | SABC 1
+dstv.com.epg.xml | 192.dstv_com | SABC 2
+dstv.com.epg.xml | 193.dstv_com | SABC 3
+dstv.com.epg.xml | 194.dstv_com | eTV
+dstv.com.epg.xml | 195.dstv_com | eExtra
+dstv.com.epg.xml | 199.dstv_com | SS Events
+dstv.com.epg.xml | 200.dstv_com | SS Blitz
+dstv.com.epg.xml | 201.dstv_com | SS Grandstand
+dstv.com.epg.xml | 202.dstv_com | SS PSL
+dstv.com.epg.xml | 203.dstv_com | SS Premier League
+dstv.com.epg.xml | 204.dstv_com | SS La Liga
+dstv.com.epg.xml | 205.dstv_com | SS Football
+dstv.com.epg.xml | 206.dstv_com | SS Football Plus
+dstv.com.epg.xml | 207.dstv_com | SS Kickoff
+dstv.com.epg.xml | 208.dstv_com | SS Africa
+dstv.com.epg.xml | 209.dstv_com | SS Action
+dstv.com.epg.xml | 210.dstv_com | SS Extra
+dstv.com.epg.xml | 211.dstv_com | SS Rugby
+dstv.com.epg.xml | 212.dstv_com | SS Cricket
+dstv.com.epg.xml | 213.dstv_com | SS Golf
+dstv.com.epg.xml | 214.dstv_com | SS Tennis
+dstv.com.epg.xml | 215.dstv_com | SS MotorSport
+dstv.com.epg.xml | 216.dstv_com | SS Schools
+dstv.com.epg.xml | 217.dstv_com | SS Extra 2
+dstv.com.epg.xml | 218.dstv_com | ESPN
+dstv.com.epg.xml | 219.dstv_com | ESPN 2
+dstv.com.epg.xml | 236.dstv_com | SportyTV
+dstv.com.epg.xml | 240.dstv_com | Racing240
+dstv.com.epg.xml | 241.dstv_com | SS Maximo
+dstv.com.epg.xml | 251.dstv_com | Soweto TV
+dstv.com.epg.xml | 260.dstv_com | Mpuma Kapa TV
+dstv.com.epg.xml | 261.dstv_com | 1KZN TV
+dstv.com.epg.xml | 262.dstv_com | Tshwane TV
+dstv.com.epg.xml | 263.dstv_com | Cape Town TV
+dstv.com.epg.xml | 265.dstv_com | GauTV
+dstv.com.epg.xml | 292.dstv_com | Lesotho TV
+dstv.com.epg.xml | 299.dstv_com | NTA International
+dstv.com.epg.xml | 300.dstv_com | PlayRoom
+dstv.com.epg.xml | 301.dstv_com | Cartoon Network
+dstv.com.epg.xml | 302.dstv_com | Cartoonito
+dstv.com.epg.xml | 303.dstv_com | Disney Channel
+dstv.com.epg.xml | 304.dstv_com | DreamWorks
+dstv.com.epg.xml | 305.dstv_com | Nickelodeon
+dstv.com.epg.xml | 306.dstv_com | Cbeebies
+dstv.com.epg.xml | 307.dstv_com | NickJr
+dstv.com.epg.xml | 308.dstv_com | NickTOONS
+dstv.com.epg.xml | 309.dstv_com | Disney Junior
+dstv.com.epg.xml | 311.dstv_com | eToonz
+dstv.com.epg.xml | 314.dstv_com | Moonbug
+dstv.com.epg.xml | 319.dstv_com | Mindset
+dstv.com.epg.xml | 320.dstv_com | Channel O
+dstv.com.epg.xml | 321.dstv_com | Mzansi Music
+dstv.com.epg.xml | 322.dstv_com | Base Pulse
+dstv.com.epg.xml | 325.dstv_com | TRACE Urban
+dstv.com.epg.xml | 326.dstv_com | TRACE Ngoma
+dstv.com.epg.xml | 327.dstv_com | Sound City
+dstv.com.epg.xml | 331.dstv_com | One Gospel
+dstv.com.epg.xml | 332.dstv_com | TRACE Gospel
+dstv.com.epg.xml | 340.dstv_com | Dumisa
+dstv.com.epg.xml | 341.dstv_com | FAITH
+dstv.com.epg.xml | 342.dstv_com | Day Star
+dstv.com.epg.xml | 343.dstv_com | TBN
+dstv.com.epg.xml | 344.dstv_com | Church TV
+dstv.com.epg.xml | 345.dstv_com | iNX Prime
+dstv.com.epg.xml | 347.dstv_com | Hilaal TV
+dstv.com.epg.xml | 400.dstv_com | BBC News
+dstv.com.epg.xml | 401.dstv_com | CNN International
+dstv.com.epg.xml | 402.dstv_com | Sky News
+dstv.com.epg.xml | 403.dstv_com | eNCA
+dstv.com.epg.xml | 404.dstv_com | SABC News
+dstv.com.epg.xml | 405.dstv_com | Newzroom Afrika
+dstv.com.epg.xml | 406.dstv_com | Al Jazeera
+dstv.com.epg.xml | 407.dstv_com | Russia Today
+dstv.com.epg.xml | 408.dstv_com | Parliamentary Service
+dstv.com.epg.xml | 409.dstv_com | CGTN News
+dstv.com.epg.xml | 410.dstv_com | CNBC Africa
+dstv.com.epg.xml | 411.dstv_com | Bloomberg Television
+dstv.com.epg.xml | 412.dstv_com | Business Day
+dstv.com.epg.xml | 413.dstv_com | NDTV 24x7
+dstv.com.epg.xml | 414.dstv_com | EuroNews
+dstv.com.epg.xml | 415.dstv_com | France 24
+dstv.com.epg.xml | 416.dstv_com | Arise News
+dstv.com.epg.xml | 417.dstv_com | Africanews
+dstv.com.epg.xml | 430.dstv_com | RAI International
+dstv.com.epg.xml | 431.dstv_com | NHK
+dstv.com.epg.xml | 435.dstv_com | RTP Mundo
+dstv.com.epg.xml | 437.dstv_com | TV5 Monde Afrique
+dstv.com.epg.xml | 447.dstv_com | CCTV 4
+dstv.com.epg.xml | 453.dstv_com | Star Plus
+dstv.com.epg.xml | 454.dstv_com | Sun TV
+dstv.com.epg.xml | 455.dstv_com | Star Vijay
+dstv.com.epg.xml | 456.dstv_com | Colors
+dstv.com.epg.xml | 489.dstv_com | Maaddii Abol
+dstv.com.epg.xml | 510.dstv_com | Telemundo (P)
+dstv.com.epg.xml | 512.dstv_com | My Channel Africa (P)
+dstv.com.epg.xml | 560.dstv_com | TVM I (P)
+dstv.com.epg.xml | 877.dstv_com | Kosmos 94.1
+epg_ripper_ZA1.xml.gz | 1.KZN.za | 1 KZN
+epg_ripper_ZA1.xml.gz | Africa.Magic.Epic.za | Africa Magic Epic
+epg_ripper_ZA1.xml.gz | Africa.Magic.Family.za | Africa Magic Family
+epg_ripper_ZA1.xml.gz | Africa.Magic.Showcase.za | Africa Magic Showcase
+epg_ripper_ZA1.xml.gz | Africanews.za | Africanews
+epg_ripper_ZA1.xml.gz | Al.Jazeera.za | Al Jazeera
+epg_ripper_ZA1.xml.gz | Arise.News.za | Arise News
+epg_ripper_ZA1.xml.gz | BBC.Brit.HD.za | BBC Brit HD
+epg_ripper_ZA1.xml.gz | BBC.Earth.HD.za | BBC Earth HD
+epg_ripper_ZA1.xml.gz | BBC.Lifestyle.za | BBC Lifestyle
+epg_ripper_ZA1.xml.gz | BBC.World.News.za | BBC World News
+epg_ripper_ZA1.xml.gz | BET.za | BET
+epg_ripper_ZA1.xml.gz | BLITZ.za | BLITZ
+epg_ripper_ZA1.xml.gz | Big.Brother.Naija.pop.up.za | Big Brother Naija pop up
+epg_ripper_ZA1.xml.gz | Bloomberg.Television.za | Bloomberg Television
+epg_ripper_ZA1.xml.gz | Business.Day.za | Business Day
+epg_ripper_ZA1.xml.gz | CBS.Justice.HD.za | CBS Justice HD
+epg_ripper_ZA1.xml.gz | CBS.Reality.za | CBS Reality
+epg_ripper_ZA1.xml.gz | CCTV.4.za | CCTV 4
+epg_ripper_ZA1.xml.gz | CGTN.News.za | CGTN News
+epg_ripper_ZA1.xml.gz | CNBC.Africa.za | CNBC Africa
+epg_ripper_ZA1.xml.gz | CNN.International.HD.za | CNN International HD
+epg_ripper_ZA1.xml.gz | CRICKET.za | CRICKET
+epg_ripper_ZA1.xml.gz | Cape.Town.TV.za | Cape Town TV
+epg_ripper_ZA1.xml.gz | Cartoon.Network.HD.za | Cartoon Network HD
+epg_ripper_ZA1.xml.gz | Cartoonito.za | Cartoonito
+epg_ripper_ZA1.xml.gz | Cbeebies.za | Cbeebies
+epg_ripper_ZA1.xml.gz | Channel.O.HD.za | Channel O HD
+epg_ripper_ZA1.xml.gz | Comedy.Central.za | Comedy Central
+epg_ripper_ZA1.xml.gz | Curiosity.Channel.za | Curiosity Channel
+epg_ripper_ZA1.xml.gz | Day.Star.za | Day Star
+epg_ripper_ZA1.xml.gz | Discovery.Channel.HD.za | Discovery Channel HD
+epg_ripper_ZA1.xml.gz | Discovery.Family.HD.za | Discovery Family HD
+epg_ripper_ZA1.xml.gz | Discovery.ID.za | Discovery ID
+epg_ripper_ZA1.xml.gz | Disney.Channel.za | Disney Channel
+epg_ripper_ZA1.xml.gz | Disney.Junior.za | Disney Junior
+epg_ripper_ZA1.xml.gz | DreamWorks.za | DreamWorks
+epg_ripper_ZA1.xml.gz | Dumisa.za | Dumisa
+epg_ripper_ZA1.xml.gz | E!.Entertainment.HD.za | E! Entertainment HD
+epg_ripper_ZA1.xml.gz | ESPN.2.HD.za | ESPN 2 HD
+epg_ripper_ZA1.xml.gz | ESPN.HD.za | ESPN HD
+epg_ripper_ZA1.xml.gz | EuroNews.Africa.za | EuroNews Africa
+epg_ripper_ZA1.xml.gz | FAITH.za | FAITH
+epg_ripper_ZA1.xml.gz | Food.Network.HD.za | Food Network HD
+epg_ripper_ZA1.xml.gz | GOLF.za | GOLF
+epg_ripper_ZA1.xml.gz | GRANDSTAND.za | GRANDSTAND
+epg_ripper_ZA1.xml.gz | GauTV.za | GauTV
+epg_ripper_ZA1.xml.gz | HGTV.za | HGTV
+epg_ripper_ZA1.xml.gz | Hilaal.TV.za | Hilaal TV
+epg_ripper_ZA1.xml.gz | History.HD.za | History HD
+epg_ripper_ZA1.xml.gz | IGNITION.za | IGNITION
+epg_ripper_ZA1.xml.gz | Jim.Jam.za | Jim Jam
+epg_ripper_ZA1.xml.gz | KIX.za | KIX
+epg_ripper_ZA1.xml.gz | KykNET.&.Kie.HD.za | KykNET & Kie HD
+epg_ripper_ZA1.xml.gz | KykNET.HD.za | KykNET HD
+epg_ripper_ZA1.xml.gz | KykNET.Nou.za | KykNET Nou
+epg_ripper_ZA1.xml.gz | Lesotho.TV.za | Lesotho TV
+epg_ripper_ZA1.xml.gz | M-Net.HD.za | M-Net HD
+epg_ripper_ZA1.xml.gz | M.Movies.1.za | M Movies 1
+epg_ripper_ZA1.xml.gz | M.Movies.2.za | M Movies 2
+epg_ripper_ZA1.xml.gz | M.Movies.3.za | M Movies 3
+epg_ripper_ZA1.xml.gz | M.Movies.4.za | M Movies 4
+epg_ripper_ZA1.xml.gz | MAXIMO.1.za | MAXIMO 1
+epg_ripper_ZA1.xml.gz | MOTORSPORT.za | MOTORSPORT
+epg_ripper_ZA1.xml.gz | MTV.base.za | MTV base
+epg_ripper_ZA1.xml.gz | MTV.za | MTV
+epg_ripper_ZA1.xml.gz | Mindset.za | Mindset
+epg_ripper_ZA1.xml.gz | Moja.Love.HD.za | Moja Love HD
+epg_ripper_ZA1.xml.gz | Moonbug.za | Moonbug
+epg_ripper_ZA1.xml.gz | MovieRoom.za | MovieRoom
+epg_ripper_ZA1.xml.gz | Mpuma.Kapa.za | Mpuma Kapa
+epg_ripper_ZA1.xml.gz | Mzansi.Bioskop.za | Mzansi Bioskop
+epg_ripper_ZA1.xml.gz | Mzansi.Magic.15.pop.up.za | Mzansi Magic 15 pop up
+epg_ripper_ZA1.xml.gz | Mzansi.Magic.HD.za | Mzansi Magic HD
+epg_ripper_ZA1.xml.gz | Mzansi.Music.za | Mzansi Music
+epg_ripper_ZA1.xml.gz | Mzansi.Wethu.HD.za | Mzansi Wethu HD
+epg_ripper_ZA1.xml.gz | NDTV.24x7.za | NDTV 24x7
+epg_ripper_ZA1.xml.gz | NHK.za | NHK
+epg_ripper_ZA1.xml.gz | NTA.I.za | NTA I
+epg_ripper_ZA1.xml.gz | NatGeo.Wild.za | NatGeo Wild
+epg_ripper_ZA1.xml.gz | National.Geographic.Channel.za | National Geographic Channel
+epg_ripper_ZA1.xml.gz | Newzroom.Afrika.za | Newzroom Afrika
+epg_ripper_ZA1.xml.gz | NickJr.za | NickJr
+epg_ripper_ZA1.xml.gz | NickTOONS.za | NickTOONS
+epg_ripper_ZA1.xml.gz | Nickelodeon.za | Nickelodeon
+epg_ripper_ZA1.xml.gz | One.Gospel.za | One Gospel
+epg_ripper_ZA1.xml.gz | PSL.za | PSL
+epg_ripper_ZA1.xml.gz | Parliamentary.Service.za | Parliamentary Service
+epg_ripper_ZA1.xml.gz | Playroom.za | Playroom
+epg_ripper_ZA1.xml.gz | RAI.International.za | RAI International
+epg_ripper_ZA1.xml.gz | ROK.za | ROK
+epg_ripper_ZA1.xml.gz | RTPI.za | RTPI
+epg_ripper_ZA1.xml.gz | RUGBY.za | RUGBY
+epg_ripper_ZA1.xml.gz | Racing.240.za | Racing 240
+epg_ripper_ZA1.xml.gz | Real.Time.za | Real Time
+epg_ripper_ZA1.xml.gz | Russia.Today.za | Russia Today
+epg_ripper_ZA1.xml.gz | SABC.1.HD.za | SABC 1 HD
+epg_ripper_ZA1.xml.gz | SABC.2.HD.za | SABC 2 HD
+epg_ripper_ZA1.xml.gz | SABC.3.HD.za | SABC 3 HD
+epg_ripper_ZA1.xml.gz | SABC.News.za | SABC News
+epg_ripper_ZA1.xml.gz | SS.Action.za | SS Action
+epg_ripper_ZA1.xml.gz | SS.Events.za | SS Events
+epg_ripper_ZA1.xml.gz | SS.Football.za | SS Football
+epg_ripper_ZA1.xml.gz | SS.La.Liga.za | SS La Liga
+epg_ripper_ZA1.xml.gz | SS.Premier.League.za | SS Premier League
+epg_ripper_ZA1.xml.gz | SS.Variety.1.za | SS Variety 1
+epg_ripper_ZA1.xml.gz | SS.Variety.2.za | SS Variety 2
+epg_ripper_ZA1.xml.gz | SS.Variety.3.za | SS Variety 3
+epg_ripper_ZA1.xml.gz | SS.Variety.4.za | SS Variety 4
+epg_ripper_ZA1.xml.gz | SWITCH’D.ON.Channel.109.(HD).za | SWITCH’D ON Channel 109 (HD)
+epg_ripper_ZA1.xml.gz | Sky.News.za | Sky News
+epg_ripper_ZA1.xml.gz | Sound.City.za | Sound City
+epg_ripper_ZA1.xml.gz | Soweto.TV.za | Soweto TV
+epg_ripper_ZA1.xml.gz | Spice.TV.za | Spice TV
+epg_ripper_ZA1.xml.gz | Star.Khanya.za | Star Khanya
+epg_ripper_ZA1.xml.gz | Star.Life.HD.za | Star Life HD
+epg_ripper_ZA1.xml.gz | Studio.Universal.HD.za | Studio Universal HD
+epg_ripper_ZA1.xml.gz | SuperSport.School.HD.za | SuperSport School HD
+epg_ripper_ZA1.xml.gz | TBN.za | TBN
+epg_ripper_ZA1.xml.gz | TENNIS.za | TENNIS
+epg_ripper_ZA1.xml.gz | TLC.HD.za | TLC HD
+epg_ripper_ZA1.xml.gz | TLNovelas.za | TLNovelas
+epg_ripper_ZA1.xml.gz | TNT.Africa.HD.za | TNT Africa HD
+epg_ripper_ZA1.xml.gz | TRACE.Africa.za | TRACE Africa
+epg_ripper_ZA1.xml.gz | TRACE.URBAN.HD.za | TRACE URBAN HD
+epg_ripper_ZA1.xml.gz | TV.Mozambique.Internacional.(P).za | TV Mozambique Internacional (P)
+epg_ripper_ZA1.xml.gz | TV5.Monde.Afrique.za | TV5 Monde Afrique
+epg_ripper_ZA1.xml.gz | TeleMundo.English.za | TeleMundo English
+epg_ripper_ZA1.xml.gz | The.Home.Channel.za | The Home Channel
+epg_ripper_ZA1.xml.gz | Trace.Gospel.za | Trace Gospel
+epg_ripper_ZA1.xml.gz | Travel.Channel.za | Travel Channel
+epg_ripper_ZA1.xml.gz | Tshwane.TV.za | Tshwane TV
+epg_ripper_ZA1.xml.gz | Universal.TV.HD.za | Universal TV HD
+epg_ripper_ZA1.xml.gz | VIA.HD.za | VIA HD
+epg_ripper_ZA1.xml.gz | WWE.CHANNEL.za | WWE CHANNEL
+epg_ripper_ZA1.xml.gz | WildEarth.za | WildEarth
+epg_ripper_ZA1.xml.gz | Zee.World.HD.za | Zee World HD
+epg_ripper_ZA1.xml.gz | Zee.Zonke.HD.za | Zee Zonke HD
+epg_ripper_ZA1.xml.gz | e.TV.HD.za | e.TV HD
+epg_ripper_ZA1.xml.gz | eExtra HD.za | eExtra HD
+epg_ripper_ZA1.xml.gz | eMovies.Extra.za | eMovies Extra
+epg_ripper_ZA1.xml.gz | eMovies.za | eMovies
+epg_ripper_ZA1.xml.gz | eNCA.za | eNCA
+epg_ripper_ZA1.xml.gz | eToonz.za | eToonz
+epg_ripper_ZA1.xml.gz | iNX.Prime.za | iNX Prime
