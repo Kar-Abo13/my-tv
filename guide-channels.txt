@@ -141,6 +141,7 @@ dstv.com.epg.xml | 414.dstv_com | EuroNews
 dstv.com.epg.xml | 415.dstv_com | France 24
 dstv.com.epg.xml | 416.dstv_com | Arise News
 dstv.com.epg.xml | 417.dstv_com | Africanews
+dstv.com.epg.xml | 425.dstv_com | WION
 dstv.com.epg.xml | 430.dstv_com | RAI International
 dstv.com.epg.xml | 431.dstv_com | NHK
 dstv.com.epg.xml | 435.dstv_com | RTP Mundo
