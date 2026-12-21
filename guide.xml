@@ -1,331 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="my-tv"><channel id="SABC1.za@SD"><display-name>SABC 1 (720p)</display-name></channel><channel id="SABC2.za@SD"><display-name>SABC 2</display-name></channel><channel id="SABC3.za@SD"><display-name>SABC 3 (576i)</display-name></channel><channel id="SABCNews.za@SD"><display-name>SABC News (720p)</display-name></channel><programme start="20261219190500 +0000" stop="20261219212400 +0000" channel="SABC1.za@SD">
-    <title lang="en">Metro FM Music Awards 2026</title>
-    <desc lang="en">The 20th METRO FM Music Awards 2026 (MMAs) took place on Saturday, 25 April 2026 at the Durban ICC in eThekwini, KwaZulu-Natal, celebrating 40 years of METRO FM under the theme 'Honouring Icons, Elevating Stars'.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Awards</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">E1</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261219212400 +0000" stop="20261219220000 +0000" channel="SABC1.za@SD">
-    <title lang="en">Playlist</title>
-    <desc lang="en">'S1/E9 of 26'. Designed to be highly interactive Playlist encourages viewers to engage via social media and share their own playlists.</desc>
-    <category lang="en">Music</category>
-    <category lang="en">Music Mix</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S1E9</episode-num>
-    <rating system="ZA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261219220000 +0000" stop="20261219222900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Playlist</title>
-    <desc lang="en">Designed to be highly interactive Playlist encourages viewers to engage via social media and share their own playlists.</desc>
-    <category lang="en">Music</category>
-    <category lang="en">Music Mix</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <rating system="ZA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261219222900 +0000" stop="20261219230000 +0000" channel="SABC1.za@SD">
-    <title lang="en">Connect</title>
-    <desc lang="en">Check out your favourite artists on our brand new show Connect! Hosted by Mzansi's biggest artists we bring you the latest music video hits and social media trends.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Talk</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/431651_Connect_2022.jpg" />
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261220030000 +0000" channel="SABC1.za@SD">
-    <title lang="en">SA Music</title>
-    <desc lang="en">Get the latest on South African and international music, entertainment news, interviews, reviews, hot brands and more.</desc>
-    <category lang="en">Music</category>
-    <category lang="en">Music Mix</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="SABC1.za@SD">
-    <title lang="en">Daily Thetha</title>
-    <desc lang="en">'S7/E20 of 206'. Join an audience-driven, live education talk show that seeks to inspire the youth of Mzansi by engaging them in various issues that affect their lives.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Talk</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S7E20</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220040000 +0000" stop="20261220055900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Faith Under Fire</title>
-    <desc lang="en">Fireman Tom Hatcher is at the end of his rope. He saves lives, but couldn't save his wife from cancer. Now his daughter faces the same battle.</desc>
-    <credits>
-      <actor>Toni Brixton</actor>
-      <actor>Trvor Morgan</actor>
-      <actor>Yaga DaCosta</actor>
-    </credits>
-    <category lang="en">Movies</category>
-    <category lang="en">Drama</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/397030_Faith_Under_Fire_2018.jpg" />
-    <rating system="ZA">
-      <value>13</value>
-    </rating>
-  </programme>
-  <programme start="20261220055900 +0000" stop="20261220062900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Imvelo</title>
-    <desc lang="en">'S2/E12 of 26'. Imvelo is a magazine show that focuses on African Traditional Practices that are done at various traditional rituals and events.</desc>
-    <category lang="en">Religious</category>
-    <category lang="en">African Traditional</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S2E12</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220062900 +0000" stop="20261220072900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Gospel Avenue</title>
-    <desc lang="en">'S2/E22 of 52'. A Sunday morning dose of traditional gospel music with your favourite celebrities as they share their journeys in faith through gospel artists and the music they've selected.</desc>
-    <category lang="en">Music</category>
-    <category lang="en">Music Mix</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S2E22</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220072900 +0000" stop="20261220075900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Skeem Saam</title>
-    <desc lang="en">'S15/E121 of 260'. Fefo is forced to swallow his pride and return Jacqui home. Kat receives pleasant news about Summer.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S15E121</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220075900 +0000" stop="20261220082900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Skeem Saam</title>
-    <desc lang="en">'S15/E122 of 260'. Mr Kgomo and Melita clash over the appropriate punishment for Jacqui. Shongwe worries his past may get in the way of a good opportunity that's just presented itself.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S15E122</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220082900 +0000" stop="20261220085900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Skeem Saam</title>
-    <desc lang="en">'S15/E123 of 260'. After two months in hospital, Evelyn returns home with one goal in mind. Lehasa receives a text that unsettles his wife.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S15E123</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220085900 +0000" stop="20261220092900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Skeem Saam</title>
-    <desc lang="en">'S15/E124 of 260'. An anonymous cryptic message puts Turf families on edge. Evelyn and Mrs Kgomo fall out over Toby. Marothi learns his company may be beyond saving.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S15E124</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220092900 +0000" stop="20261220095900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Skeem Saam</title>
-    <desc lang="en">'S15/E125 of 260'. Evelyn rejects Mosebjadi's apology, leaving her devastated. Marothi's financial woes keep escalating. MaNtuli believes she has unmasked the latest scammer in Turf.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S15E125</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220095900 +0000" stop="20261220102900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Uzalo</title>
-    <desc lang="en">'S12/E208 of 260'. Ma-Ten-Ten discovers Phefeni's betrayal and turns his fury on Nkazimulo. Nyawo finds himself at the mercy of a dangerous Prostitute while Prince makes a grand return to KwaNjomane.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S12E208</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220102900 +0000" stop="20261220105900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Uzalo</title>
-    <desc lang="en">'S12/E209 of 260'. Ma-Ten-Ten puts a deadly price on Phefeni's betrayal, Mandisa warns Madlala to stay away from Sbu, and Sibongiseni's pensdown plans hit a brick wall at home.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S12E209</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220105900 +0000" stop="20261220112900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Uzalo</title>
-    <desc lang="en">'S12/E210 of 260'. Nokuthula and Geja are excited about their upcoming marriage. Madlala and MaDongwe come up with a solid plan to save Sbu from Mandisa's clutches.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S12E210</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220112900 +0000" stop="20261220115900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Uzalo</title>
-    <desc lang="en">'S12/E211 of 260'. Phefeni turns to desperate measures to settle his debt with Ma-Ten-Ten. A familiar face gives Lilly and Nyawo their first real lead to Maswidi.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S12E211</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220115900 +0000" stop="20261220122900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Uzalo</title>
-    <desc lang="en">'S12/E212 of 260'. Phefeni returns with blood money, securing temporary freedom for Nkazimulo. Sibongiseni clears Mondli out of the house and lets Gobiqolo into his pens-down party.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S12E212</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220122900 +0000" stop="20261220125900 +0000" channel="SABC1.za@SD">
-    <title lang="en">CAF Highlights</title>
-    <desc lang="en">The CAF Highlights 2026/27.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Football</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">E6</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220125900 +0000" stop="20261220150000 +0000" channel="SABC1.za@SD">
-    <title lang="en">2026 CAF Confederations Cup</title>
-    <desc lang="en">CAF Confederations Cup 2026 Red Arrows FC (Zam) vs Singida Black Stars (Tan).</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Football</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="SABC1.za@SD">
-    <title lang="en">CAF Highlights</title>
-    <desc lang="en">CAF Highlights 2026/27.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Football</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">E6</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="SABC1.za@SD">
-    <title lang="en">Go Viral</title>
-    <desc lang="en">'S1/E6 of 13'. Pistole Gwijo has become known online for content centred around iGwijo - the powerful call-and-response tradition of a cappella singing rooted in South African culture.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Lifestyle</category>
-    <category lang="en">Talk</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S1E6</episode-num>
-    <rating system="ZA">
-      <value>13</value>
-    </rating>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="SABC1.za@SD">
-    <title lang="en">Rands First September 2025</title>
-    <desc lang="en">Rands First Sunday is proud to mark its 10th Anniversary titled The 10 Groove Commandments, an epic celebration honouring everything that defines the brand: good music, good people and unmatched energy.</desc>
-    <category lang="en">Music</category>
-    <category lang="en">Concerts</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">E2</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220172900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Xhosa/Zulu News</title>
-    <desc lang="en">'E264 of 487'. Daily news reports on local and international events in Xhosa and Zulu.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">News</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">E264</episode-num>
-    <rating system="ZA">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261220172900 +0000" stop="20261220175900 +0000" channel="SABC1.za@SD">
-    <title lang="en">Ekhaya</title>
-    <desc lang="en">'S1/E4 of 9'. We engage in family conflicts regarding homes, as we know that a home is more than just the walls and its structure.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Social</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/262314_Ekhaya.jpg" />
-    <episode-num system="onscreen">S1E4</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220175900 +0000" stop="20261220190000 +0000" channel="SABC1.za@SD">
-    <title lang="en">Emjindini</title>
-    <sub-title lang="en">Woza Nazo</sub-title>
-    <desc lang="en">'S1/E2 of 4 - Woza Nazo'. Thembi and Sabelo fight after Sabelo kicks Xoli out. Thembi is slapped with a hefty fine for Vibes' illegal connection. Sipho dreams of saving Nandi's day at the Valentine's Ball.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Drama</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S1E2</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SABC1.za@SD">
-    <title lang="en">This Christmas</title>
-    <desc lang="en">A Christmas-time drama centred around the Whitfield family's first holiday together in four years.</desc>
-    <credits>
-      <actor>Delroy Lindo</actor>
-      <actor>Idris Elba</actor>
-    </credits>
-    <category lang="en">Movies</category>
-    <category lang="en">Drama</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/220497_thischristmas.jpg" />
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="SABC1.za@SD">
-    <title lang="en">Gospel Avenue</title>
-    <desc lang="en">'S2/E16 of 52'. A Sunday morning dose of traditional gospel music with your favourite celebrities as they share their journeys in faith through gospel artists and the music they've selected.</desc>
-    <category lang="en">Music</category>
-    <category lang="en">Music Mix</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S2E16</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261221025900 +0000" channel="SABC1.za@SD">
+<tv generator-info-name="my-tv"><channel id="SABC1.za@SD"><display-name>SABC 1 (720p)</display-name></channel><channel id="SABC2.za@SD"><display-name>SABC 2</display-name></channel><channel id="SABC3.za@SD"><display-name>SABC 3 (576i)</display-name></channel><channel id="SABCNews.za@SD"><display-name>SABC News (720p)</display-name></channel><programme start="20261220220000 +0000" stop="20261221025900 +0000" channel="SABC1.za@SD">
     <title lang="en">SA Music</title>
     <desc lang="en">'S2/E18 of 130'. Get the latest on South African and international music, entertainment news, interviews, reviews, hot brands and more.</desc>
     <category lang="en">Music</category>
@@ -835,26 +509,9 @@
   </programme>
   <programme start="20261222060000 +0000" stop="20261222062900 +0000" channel="SABC1.za@SD">
     <title lang="en">Generations: The Legacy</title>
-    <desc lang="en">'S35/E156 of 261'. G-Wagon manages to surprise Lucy with the help of his brothers, but Masokhela puts a damper on things. Swazi refuses to leave Baby Cebo's side even though he seems to do better.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
-    <episode-num system="onscreen">S35E156</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
   </programme>
   <programme start="20261222062900 +0000" stop="20261222065900 +0000" channel="SABC1.za@SD">
     <title lang="en">uBettina Wethu</title>
-    <sub-title lang="en">True Love Wins</sub-title>
-    <desc lang="en">'S3/E49 of 52 - True Love Wins'. The story of a naïve rural girl who gets a job working for one of Johannesburg's most eligible bachelors.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Soap</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/274377_uBettinaWethu.jpg" />
-    <episode-num system="onscreen">S3E49</episode-num>
-    <rating system="ZA">
-      <value>PG13</value>
-    </rating>
   </programme>
   <programme start="20261222065900 +0000" stop="20261222072900 +0000" channel="SABC1.za@SD">
     <title lang="en">Uzalo</title>
@@ -1133,242 +790,381 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261219200600 +0000" stop="20261219220000 +0000" channel="SABC2.za@SD">
-    <title lang="en">S.W.A.T: Firefight</title>
-    <desc lang="en">Detroit PD borrows an LA SWAT leader as an instructor to train their SWAT team. After a real SWAT action, a madman with special skills, obsessed with revenge, is released on bail.</desc>
-    <credits>
-      <actor>Macht</actor>
-      <actor>Gabriel</actor>
-      <actor>Patrick</actor>
-      <actor>Robert</actor>
-      <actor>Pope</actor>
-      <actor>Carly</actor>
-    </credits>
-    <category lang="en">Movies</category>
-    <category lang="en">Action</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+  <programme start="20261222223000 +0000" stop="20261223030000 +0000" channel="SABC1.za@SD">
+    <title lang="en">SA Music</title>
+    <desc lang="en">'S2/E20 of 130'. Get the latest on South African and international music, entertainment news, interviews, reviews, hot brands and more.</desc>
+    <category lang="en">Music</category>
+    <category lang="en">Music Mix</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S2E20</episode-num>
     <rating system="ZA">
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261219220000 +0000" stop="20261220010000 +0000" channel="SABC2.za@SD">
-    <title lang="en">The Full View</title>
-    <desc lang="en">'E263 of 365'. Full View makes sense of all the news of the day. The show also features 30 minutes of market sense in-depth.</desc>
+  <programme start="20261223030000 +0000" stop="20261223030200 +0000" channel="SABC1.za@SD">
+    <title lang="en">Listen For A Moment</title>
+    <desc lang="en">'S6/E30 of 52'. Devotional faith messages, drawn from across the various devotions from Aum, Izwi la Bantu, Listen For A Moment, Journeys Of Inspiration and Reflections Of Faith.</desc>
+    <category lang="en">Religious</category>
+    <category lang="en">Other</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S6E30</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223030200 +0000" stop="20261223040000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Daily Thetha</title>
+    <desc lang="en">'S7/E23 of 206'. Join an audience-driven, live education talk show that seeks to inspire the youth of Mzansi by engaging them in various issues that affect their lives.</desc>
     <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/246905_FullView.jpg" />
-    <episode-num system="onscreen">E263</episode-num>
+    <category lang="en">Talk</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S7E23</episode-num>
     <rating system="ZA">
-      <value>PG</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="SABC2.za@SD">
-    <title lang="en">The Late Edition</title>
-    <desc lang="en">'E263 of 365'. A 360 degree view of all the stories that made headlines through packages, features, and interviews.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347703_The Late Edition.jpg" />
-    <episode-num system="onscreen">E263</episode-num>
-    <rating system="ZA">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="SABC2.za@SD">
-    <title lang="en">The Magical Room Of Mimo &amp; Bobo</title>
-    <desc lang="en">'E122 of 130'. Mimo the panda bear and his loyal friend Bobo the monkey discover the world through a series of fun adventures. Learn colours, first words, songs, and counting with these videos for babies.</desc>
+  <programme start="20261223040000 +0000" stop="20261223041500 +0000" channel="SABC1.za@SD">
+    <title lang="en">YO.TV Land</title>
+    <desc lang="en">'S28/E199 of 208'. Animation, storytelling trees, songs, dancing, fun characters and a magical bus enrich and entertain kids.</desc>
     <category lang="en">Kids</category>
-    <category lang="en">Animated</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">E122</episode-num>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Adventure</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S28E199</episode-num>
     <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="SABC2.za@SD">
-    <title lang="en">The Magical Room Of Mimo &amp; Bobo</title>
-    <desc lang="en">'E123 of 130'. Mimo the panda bear and his loyal friend Bobo the monkey discover the world through a series of fun adventures. Learn colours, first words, songs, and counting with these videos for babies.</desc>
+  <programme start="20261223041500 +0000" stop="20261223043000 +0000" channel="SABC1.za@SD">
+    <title lang="en">YO.TV Land</title>
+    <desc lang="en">'S28/E200 of 208'. Animation, storytelling trees, songs, dancing, fun characters and a magical bus enrich and entertain kids.</desc>
     <category lang="en">Kids</category>
-    <category lang="en">Animated</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">E123</episode-num>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Adventure</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S28E200</episode-num>
     <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Super Book</title>
-    <desc lang="en">'S2/E7 of 13'. Animated stories of real Bible heroes whose success came from trusting God and following His direction.</desc>
+  <programme start="20261223043000 +0000" stop="20261223044500 +0000" channel="SABC1.za@SD">
+    <title lang="en">Nali Bali</title>
+    <desc lang="en">'S23/E14 of 52'. Different new programs to use when assisting learners with literacy reading.</desc>
+    <category lang="en">Kids</category>
+    <category lang="en">Education</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/242087_NaliBali.jpg" />
+    <episode-num system="onscreen">E14</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223044500 +0000" stop="20261223050000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Nali Bali</title>
+    <desc lang="en">Different new programs to use when assisting learners with literacy reading.</desc>
+    <category lang="en">Kids</category>
+    <category lang="en">Education</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/242087_NaliBali.jpg" />
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Takalani Sesame</title>
+    <desc lang="en">'S15/E4 of 13'. It's Basma's birthday! Her friends plan a surprise party for her. Jad is supposed to pick flowers but feels unsure about it because he's a boy. Moshe helps Jad understand that anyone can pick flowers.</desc>
     <category lang="en">Kids</category>
     <category lang="en">Edutainment</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/227526_superbook.jpg" />
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/353714_Takalani_Sesame.jpg" />
+    <episode-num system="onscreen">S15E4</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="SABC1.za@SD">
+    <title lang="en">YO.TV Land</title>
+    <desc lang="en">'E172 of 260'. Animation, storytelling trees, songs, dancing, fun characters and a magical bus enrich and entertain kids.</desc>
+    <category lang="en">Kids</category>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Adventure</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">E172</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Generations: The Legacy</title>
+    <desc lang="en">'S35/E157 of 261'. Jack's world continues to spiral as he searches for answers. Tau tasks Lulama with an important story and AriT is caught at the wrong place whilst Nokwazi feels some type of way about G-Wagon's latest gesture.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Soap</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S35E157</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="SABC1.za@SD">
+    <title lang="en">uBettina Wethu</title>
+    <sub-title lang="en">A Rude Prelude</sub-title>
+    <desc lang="en">'S3/E50 of 52 - A Rude Prelude'. The story of a naïve rural girl who gets a job working for one of Johannesburg's most eligible bachelors.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Soap</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/274377_uBettinaWethu.jpg" />
+    <episode-num system="onscreen">S3E50</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Uzalo</title>
+    <desc lang="en">'S12/E214 of 260'. Sbu threatens to expel the Shlobos from church. Mondli turns his son's after-party into a morning none of them will forget.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Soap</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S12E214</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Skeem Saam</title>
+    <desc lang="en">'S15/E127 of 260'. A cruel scam leaves MaNtuli's Christmas hanging in the balance. Charles accuses Alfred of spending too much time with Salamina.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Soap</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S15E127</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223083000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Amalanga Awafani</title>
+    <desc lang="en">'S2/E152 of 260'. A pair of dreamers refuse to let go of an ambitious Christmas vision. Jobe leans into Christmas festivities. An innocent misunderstanding turns a relaxing day into an unforgettable comedy of errors.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Telenovela</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S2E152</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Rented Family</title>
+    <desc lang="en">'S2/E17 of 26'. Muzi is a self-made township-rich entrepreneur who has his fingers in many pies. He owns taxis, a chisa nyama and the biggest house on his street - which he is constantly extending to rent out more rooms.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Sitcom</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S2E17</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Daily Thetha</title>
+    <desc lang="en">'S7/E148 of 206'. Join an audience-driven, live education talk show that seeks to inspire the youth of Mzansi by engaging them in various issues that affect their lives.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Talk</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S7E148</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Local Movie</title>
+    <desc lang="en">We bring you the best of African movies.</desc>
+    <category lang="en">Movies</category>
+    <category lang="en">Drama</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">E2</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Connect</title>
+    <sub-title lang="en">Thabsie</sub-title>
+    <desc lang="en">'S2/E7 of 26 - Thabsie'. Check out your favourite artists on our brand new show Connect! Hosted by Mzansi's biggest artists we bring you the latest music video hits and social media trends.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Talk</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/431651_Connect_2022.jpg" />
     <episode-num system="onscreen">S2E7</episode-num>
     <rating system="ZA">
-      <value>18</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220043000 +0000" stop="20261220045700 +0000" channel="SABC2.za@SD">
-    <title lang="en">Super Book</title>
-    <desc lang="en">'S2/E8 of 13'. Animated stories of real Bible heroes whose success came from trusting God and following His direction.</desc>
-    <category lang="en">Kids</category>
-    <category lang="en">Edutainment</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/227526_superbook.jpg" />
-    <episode-num system="onscreen">S2E8</episode-num>
-    <rating system="ZA">
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme start="20261220045700 +0000" stop="20261220050000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Crux</title>
-    <desc lang="en">'S2/E6 of 130'. A magazine programme that focuses on issues from a Christian perspective and features Christian-related news and actuality.</desc>
-    <category lang="en">Religious</category>
-    <category lang="en">Christianity</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/250462_Crux.jpg" />
-    <episode-num system="onscreen">S2E6</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220063000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Morning Live</title>
-    <desc lang="en">'E264 of 365'. This show carries the diary for the day, market sense, general news, crime and courts issues, political issues, sports news, live weather and traffic reports.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/82884_leanne_082ap.jpg" />
-    <episode-num system="onscreen">E264</episode-num>
-    <rating system="ZA">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261220063000 +0000" stop="20261220073000 +0000" channel="SABC2.za@SD">
-    <title lang="en">The Taste Master Mzansi Food Tour</title>
-    <desc lang="en">'S1/E5 of 6'. Chef Aren Pollack and Taste Master Professionals winner Messi Karodia travel across South Africa to explore the people, places, ingredients and traditions that shape its food culture.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Cuisine</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">S1E5</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Test Series Build-Up</title>
-    <sub-title lang="en">South Africa vs England Build up</sub-title>
-    <desc lang="en">'E4 of 15 - South Africa vs England Build up'. Get ready for an epic summer of cricket as South Africa takes on England in the ultimate Test series build-up!</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Cricket</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">E4</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220080000 +0000" stop="20261220160000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Test Series</title>
-    <sub-title lang="en">South Africa vs England</sub-title>
-    <desc lang="en">'E4 of 15 - South Africa vs England'. Watch South Africa battle England in the highly anticipated 2026 Test series!</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Cricket</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">E4</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Cricket South Africa Vs England...</title>
-    <desc lang="en">'Cricket South Africa Vs England Test Wrap Up 2026/27. E4 of 15'. South Africa vs England Test Wrap-up.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Cricket</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">E4</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Nuus</title>
-    <desc lang="en">'E264 of 365'. Daily actuality news reports from around the world and locally in Afrikaans.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">News</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">E264</episode-num>
-    <rating system="ZA">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="SABC2.za@SD">
-    <title lang="en">The Taste Master Mzansi Food Tour</title>
-    <desc lang="en">'S1/E6 of 6'. Chef Aren Pollack and Taste Master Professionals winner Messi Karodia travel across South Africa to explore the people, places, ingredients and traditions that shape its food culture.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Cuisine</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">S1E6</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Kasi 2 Kasi</title>
-    <desc lang="en">Mzansi celebrities take us on a tour of their kasi, sharing local culture, history and hidden gems. Each episode offers an authentic look at Mzansi's vibrant kasi through their eyes.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Reality</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <rating system="ZA">
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Sesotho/Setswana/Sepedi News</title>
-    <desc lang="en">'E264 of 365'. Daily news reports from around the world and locally in Sotho or Setswana.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">News</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">E264</episode-num>
-    <rating system="ZA">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261220190000 +0000" stop="20261220203000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Sam Nzima - Journey Through His Lens</title>
-    <desc lang="en">The story of photographer Sam Nzima, whose iconic image of Hector Pieterson during the Soweto Uprising exposes apartheid's brutality to the world.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <rating system="ZA">
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme start="20261220203000 +0000" stop="20261220220000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Stepbrothers</title>
-    <desc lang="en">Two aimless middle-aged losers, still living at home, are forced against their will to become roommates when their parents marry.</desc>
-    <credits>
-      <actor>Ferrell</actor>
-      <actor>Will</actor>
-      <actor>Reilly</actor>
-      <actor>John C</actor>
-    </credits>
+  <programme start="20261223113000 +0000" stop="20261223133000 +0000" channel="SABC1.za@SD">
+    <title lang="en">The Mitchells Vs. The Machines</title>
+    <desc lang="en">A quirky, dysfunctional family's road trip is upended when they find themselves in the middle of the robot apocalypse and suddenly become humanity's unlikeliest last hope.</desc>
     <category lang="en">Movies</category>
-    <category lang="en">Drama</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <category lang="en">Adventure</category>
+    <category lang="en">Family</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/349964_The Mitchells vs. the Machines.jpg" />
     <rating system="ZA">
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220222700 +0000" channel="SABC2.za@SD">
-    <title lang="en">Stepbrothers</title>
-    <sub-title lang="en">Stepbrothers</sub-title>
-    <desc lang="en">Two aimless middle-aged losers, still living at home, are forced against their will to become roommates when their parents marry.</desc>
-    <credits>
-      <actor>Ferrell</actor>
-      <actor>Will</actor>
-      <actor>Reilly</actor>
-      <actor>John C</actor>
-    </credits>
-    <category lang="en">Movies</category>
-    <category lang="en">Drama</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+  <programme start="20261223133000 +0000" stop="20261223140000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Deal Or No Deal SA</title>
+    <desc lang="en">'S4/E132 of 260'. Contestants choose from 20 sealed boxes or briefcases containing cash amounts ranging from R1 up to R250 000, testing their intuition against a mysterious 'Banker'.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Game Show</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/235312_deal_or_no_deal_sa.jpg" />
+    <episode-num system="onscreen">S4E132</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223143000 +0000" channel="SABC1.za@SD">
+    <title lang="en">She is DJ</title>
+    <desc lang="en">'S1/E3 of 13'. A production that shines a spotlight on the lives and careers of female DJs, showcasing their talent, dedication, and experiences within a often male-dominated electronic music industry.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Lifestyle</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S1E3</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223143000 +0000" stop="20261223152600 +0000" channel="SABC1.za@SD">
+    <title lang="en">Lunch Time Vibes</title>
+    <desc lang="en">'S2/E152'. LunchTime Vibes - where music is your best friend and every song is a reason to dance.</desc>
+    <category lang="en">Music</category>
+    <category lang="en">Music Mix</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S2E152</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223152600 +0000" stop="20261223153000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Listen For A Moment</title>
+    <desc lang="en">'S6/E30 of 52'. Devotional faith messages, drawn from across the various devotions from Aum, Izwi la Bantu, Listen For A Moment, Journeys Of Inspiration and Reflections Of Faith.</desc>
+    <category lang="en">Religious</category>
+    <category lang="en">Other</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S6E30</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Siswati/isiNdebele News</title>
+    <desc lang="en">'E190 of 260'. Daily news reports on local and international events in Siswati or Ndebele.</desc>
+    <category lang="en">Actuality</category>
+    <category lang="en">News</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">E190</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="SABC1.za@SD">
+    <title lang="en">EzaseZola</title>
+    <desc lang="en">'S1/E7 of 13'. Ezase Zola is closely tied to the legendary kwaito artist and actor Bonginkosi 'Zola 7' Dlamini and his deep roots in Zola, Soweto, featured heavily across SABC 1 through his hit shows, music specials, and documentaries.</desc>
+    <category lang="en">Music</category>
+    <category lang="en">Music Mix</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S1E7</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Amalanga Awafani</title>
+    <desc lang="en">'S2/E153 of 260'. A young woman faces a nerve-racking test, while a man trying to rebuild his life begins to feel trapped by his brother's good intentions.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Telenovela</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S2E153</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223173000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Xhosa/Zulu News</title>
+    <desc lang="en">'E267 of 487'. Daily news reports on local and international events in Xhosa and Zulu.</desc>
+    <category lang="en">Actuality</category>
+    <category lang="en">News</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">E267</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223173000 +0000" stop="20261223180000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Skeem Saam</title>
+    <desc lang="en">'S15/E128 of 260'. In a desperate attempt to right her wrong, MaNtuli places her own family's health in danger. Mrs Kgomo sows seeds of doubt in Evelyn's head about Sthoko.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Soap</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S15E128</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223183000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Uzalo</title>
+    <desc lang="en">'S12/E215 of 260'. Phefeni and Nkazimulo risk everything in a desperate bid to pay their deadly debt. Nkunzi is pulled deeper into a dangerous game he wants no part in.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Soap</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S12E215</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Generations: The Legacy</title>
+    <desc lang="en">'S35/E158 of 261'. Jack realises the kidnapping was an inside job. Aristotle's story offer, causes Tau to blow up at Lulu for slacking on the job. MaSokhela's jealous of how much effort G-Wagon went to for Lucy.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Soap</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">S35E158</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223190500 +0000" channel="SABC1.za@SD">
+    <title lang="en">Live Lotto Draw</title>
+    <desc lang="en">Catch all the excitement as South Africa's next lottery jackpot winner is revealed Live. Tune in for the chance to see if you are the lucky winner.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Game Show</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/784655_Live_Lotto_Draw_2026.jpg" />
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223190500 +0000" stop="20261223200000 +0000" channel="SABC1.za@SD">
+    <title lang="en">50 Years Of June 1976</title>
+    <desc lang="en">50 Years of June 1976 is a ten -part documentary that will revisit the lived experience of the 1976 youth, teachers, activist and families.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Documentary</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">E2</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Sport@10</title>
+    <desc lang="en">'E37 of 52'. A weekly show that presents the freshest, most alternative view of the world of sport.</desc>
+    <category lang="en">Sport</category>
+    <category lang="en">Football</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">E37</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="SABC1.za@SD">
+    <title lang="en">Yilungelo Lakho</title>
+    <desc lang="en">'E32 of 52'. A Nguni Consumer Affairs Program aimed at educating and informing consumers on matters pertaining to their rights in the marketplace including where and how they can pursue legal recourse.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Talk</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212292_1.jpg" />
+    <episode-num system="onscreen">E32</episode-num>
     <rating system="ZA">
       <value>16</value>
     </rating>
@@ -1858,272 +1654,353 @@
   </programme>
   <programme start="20261222180000 +0000" stop="20261222183000 +0000" channel="SABC2.za@SD">
     <title lang="en">Funny You Should Ask</title>
-    <desc lang="en">'E16 of 60'. Featuring a panel of professional stand-up comics who interact with contestants for cash and prizes.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/279061_FunnyYouShouldAsk.jpg" />
-    <episode-num system="onscreen">E16</episode-num>
-    <rating system="ZA">
-      <value>13</value>
-    </rating>
   </programme>
   <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="SABC2.za@SD">
     <title lang="en">Sesotho/Setswana/Sepedi News</title>
-    <desc lang="en">'E266 of 365'. Daily news reports from around the world and locally in Sotho or Setswana.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">News</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">E266</episode-num>
-    <rating system="ZA">
-      <value>PG</value>
-    </rating>
   </programme>
   <programme start="20261222190000 +0000" stop="20261222190500 +0000" channel="SABC2.za@SD">
     <title lang="en">Powerball Live Draw</title>
-    <desc lang="en">Experience world-class games and take your shot at winning. One moment can change everything, and every play is a chance to defy the odds.</desc>
+  </programme>
+  <programme start="20261222190500 +0000" stop="20261222193000 +0000" channel="SABC2.za@SD">
+    <title lang="en">Amalanga Awafani</title>
+  </programme>
+  <programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="SABC2.za@SD">
+    <title lang="en">Leihlo La Sechaba</title>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222220000 +0000" channel="SABC2.za@SD">
+    <title lang="en">Something Borrowed</title>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="SABC2.za@SD">
+    <title lang="en">Something Borrowed</title>
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261223010000 +0000" channel="SABC2.za@SD">
+    <title lang="en">The Full View</title>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223025900 +0000" channel="SABC2.za@SD">
+    <title lang="en">The Late Edition</title>
+  </programme>
+  <programme start="20261223025900 +0000" stop="20261223032700 +0000" channel="SABC2.za@SD">
+    <title lang="en">Our Space</title>
+    <desc lang="en">'S2/E69 of 104'. An emotionally charged, interactive daily vodcast series that unpacks the most pressing issues affecting Generation Alpha. Designed as a safe, expressive space for young voice.</desc>
     <category lang="en">Shows</category>
-    <category lang="en">Special Events</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">E58</episode-num>
+    <category lang="en">Talk</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/382335_OUR_SPACE_FAMILY_2023.jpg" />
+    <episode-num system="onscreen">S2E69</episode-num>
     <rating system="ZA">
       <value>Family</value>
     </rating>
   </programme>
-  <programme start="20261222190500 +0000" stop="20261222193000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Amalanga Awafani</title>
-    <desc lang="en">'S2/E152 of 260'. A pair of dreamers refuse to let go of an ambitious Christmas vision. Jobe leans into Christmas festivities. An innocent misunderstanding turns a relaxing day into an unforgettable comedy of errors.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Telenovela</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
-    <episode-num system="onscreen">S2E152</episode-num>
+  <programme start="20261223032700 +0000" stop="20261223032900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Crux</title>
+    <desc lang="en">'S2/E17 of 130'. A magazine programme that focuses on issues from a Christian perspective and features Christian-related news and actuality.</desc>
+    <category lang="en">Religious</category>
+    <category lang="en">Christianity</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/250462_Crux.jpg" />
+    <episode-num system="onscreen">S2E17</episode-num>
     <rating system="ZA">
-      <value>13</value>
+      <value>Family</value>
     </rating>
   </programme>
-  <programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Leihlo La Sechaba</title>
-    <desc lang="en">'E33 of 52'. An investigative programme in which journalists investigate topics of interest, developmental stories, corruption, crime and, where possible, discover the truth.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Magazine</category>
+  <programme start="20261223032900 +0000" stop="20261223065900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Morning Live</title>
+    <sub-title lang="en">Morning Live 2026/2027</sub-title>
+    <desc lang="en">'E267 of 365 - Morning Live 2026/2027'. This show carries the diary for the day, market sense, general news, crime and courts issues, political issues, sports news, live weather and traffic reports.</desc>
+    <category lang="en">Shows</category>
     <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/82899_img_4854_1.jpg" />
-    <episode-num system="onscreen">E33</episode-num>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/82884_leanne_082ap.jpg" />
+    <episode-num system="onscreen">E267</episode-num>
     <rating system="ZA">
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261222200000 +0000" stop="20261222220000 +0000" channel="SABC2.za@SD">
-    <title lang="en">Something Borrowed</title>
-    <desc lang="en">Multiple romantic complications erupt in this thoughtful drama. Kate Hudson is a bride-to-be who is completely unaware that her best friend is madly in love with her fiancé.</desc>
-    <category lang="en">Movies</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/165052_something_borrowed_2011.jpg" />
+  <programme start="20261223065900 +0000" stop="20261223075900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Eintlek Let's Connect</title>
+    <desc lang="en">'S1/E59 of 113'. This bold new talk show hosted by renowned media personalities Penny Lebyane and Fran-Rico Lucas brings honest and relevant conversations to the fore, featuring influential voices.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Talk</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S1E59</episode-num>
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223075900 +0000" stop="20261223082900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Deal Or No Deal SA</title>
+    <desc lang="en">'S4/E132 of 260'. Contestants choose from 20 sealed boxes or briefcases containing cash amounts ranging from R1 up to R250 000, testing their intuition against a mysterious 'Banker'.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Game Show</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/235312_deal_or_no_deal_sa.jpg" />
+    <episode-num system="onscreen">S4E132</episode-num>
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223082900 +0000" stop="20261223085900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Skeem Saam</title>
+    <desc lang="en">'S15/E125 of 260'. Evelyn rejects Mosebjadi's apology, leaving her devastated. Marothi's financial woes keep escalating. MaNtuli believes she has unmasked the latest scammer in Turf.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Soap</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S15E125</episode-num>
     <rating system="ZA">
       <value>13</value>
     </rating>
   </programme>
-  <programme start="20261219203000 +0000" stop="20261219220000 +0000" channel="SABC3.za@SD">
-    <title lang="en">DW News</title>
-    <desc lang="en">Detailed explanations, expert analysis and full coverage from the worlds of politics, business, sports and culture. Stories you won't see elsewhere. Fascinating insights beyond the headlines.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Current Affairs</category>
-    <category lang="en">News</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347754_DWNews.jpg" />
-    <episode-num system="onscreen">E70</episode-num>
+  <programme start="20261223085900 +0000" stop="20261223092900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Perfect Love</title>
+    <desc lang="en">'S1/E40 of 60'. Love and its different manifestations, told through little Marcelino in search of his biggest dream: to meet his mother.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Soap</category>
+    <category lang="en">Drama</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S1E40</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>13</value>
     </rating>
   </programme>
-  <programme start="20261219220000 +0000" stop="20261220053000 +0000" channel="SABC3.za@SD">
-    <title lang="en">DW News</title>
-    <desc lang="en">Detailed explanations, expert analysis and full coverage from the worlds of politics, business, sports and culture. Stories you won't see elsewhere. Fascinating insights beyond the headlines.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Current Affairs</category>
-    <category lang="en">News</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347754_DWNews.jpg" />
-    <episode-num system="onscreen">E70</episode-num>
+  <programme start="20261223092900 +0000" stop="20261223095900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Paradys</title>
+    <desc lang="en">'S1/E217 of 260'. A multi-generational family story centred on a once-promised 'Coloured paradise' that never materialised. We explore legacy, belonging, and unresolved dreams with emotional depth and authenticity.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S1E217</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>13</value>
     </rating>
   </programme>
-  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Eco Africa</title>
-    <desc lang="en">'E10 of 365'. Showcasing innovative concepts and best practice projects from Africa and Europe. With environment and climate change ideas to inspire others to get on board or start something of their own.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Conservation</category>
-    <category lang="en">Magazine</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/154580_ecoafrica.jpg" />
-    <episode-num system="onscreen">E10</episode-num>
+  <programme start="20261223095900 +0000" stop="20261223102900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Tangled Hearts</title>
+    <desc lang="en">'S1/E171 of 240'. A romantic comedy that follows six friends from different worlds and with different personalities who, in search of their dreams, find their lives intertwined by chance.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/23209_tangled_hearts_cropped_and_resized.jpg" />
+    <episode-num system="onscreen">S1E171</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>13</value>
     </rating>
   </programme>
-  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Eco India</title>
-    <desc lang="en">'E10 of 365'. The host sheds light on the projects and initiatives of individuals and organisations who tackle various environmental issues.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Conservation</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347755_EcoIndia.jpg" />
-    <episode-num system="onscreen">E10</episode-num>
+  <programme start="20261223102900 +0000" stop="20261223112900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Bom Sucesso - A Life Worth Living</title>
+    <sub-title lang="en">Bom Sucesso-A Life Worth Living 77</sub-title>
+    <desc lang="en">'E77 of 120 - Bom Sucesso-A Life Worth Living 77'. Paloma receives a report that says she has only six months to live, which pushes her to do things she has always wished to do.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">E77</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261220063000 +0000" stop="20261220064500 +0000" channel="SABC3.za@SD">
-    <title lang="en">Shift</title>
-    <desc lang="en">'E11 of 365'. Can I use blockchain technology? Will artificial intelligence take over my career? What exactly is 'Machine Learning'? These are some of the questions SHIFT - Living in the Digital Age' tries to answer.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Technology</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
-    <episode-num system="onscreen">E11</episode-num>
-    <rating system="ZA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261220064500 +0000" stop="20261220070100 +0000" channel="SABC3.za@SD">
-    <title lang="en">Shift</title>
-    <desc lang="en">'E12 of 365'. Can I use blockchain technology? Will artificial intelligence take over my career? What exactly is 'Machine Learning'? These are some of the questions SHIFT - Living in the Digital Age' tries to answer.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Technology</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
-    <episode-num system="onscreen">E12</episode-num>
-    <rating system="ZA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261220070100 +0000" stop="20261220073100 +0000" channel="SABC3.za@SD">
-    <title lang="en">AfriMaxx</title>
-    <desc lang="en">'S1/E10 of 365'. Featuring your weekly gateway into Africa's vibrant lifestyle and creative scene. From fashion, design and architecture to art, food, and travel, the show uncovers the innovation shaping modern African culture.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Lifestyle</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/283284_Afrimaxx.jpg" />
-    <episode-num system="onscreen">S1E10</episode-num>
-    <rating system="ZA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261220073100 +0000" stop="20261220080000 +0000" channel="SABC3.za@SD">
-    <title lang="en">77 Percent</title>
-    <desc lang="en">'E7 of 365'. Seventy seven percent of Africans are younger than 35, but are also the least represented. We bring you hard-hitting reports, personal stories and lively discussions from the continent about issues that matter the most.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/376195_77percent.jpg" />
-    <episode-num system="onscreen">E7</episode-num>
-    <rating system="ZA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Close Up</title>
-    <desc lang="en">We showcase a well-known showbiz personality and feature intimate interviews, coupled with never-before-seen images of the star.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Biography</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347749_Closeup.jpg" />
-    <episode-num system="onscreen">E3</episode-num>
-    <rating system="ZA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Euromaxx</title>
-    <desc lang="en">Europe in all its diversity and fascination, DW's magazine offers its international viewers absorbing insights into European culture and lifestyle.</desc>
+  <programme start="20261223112900 +0000" stop="20261223115900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Unpacked with Relebogile</title>
+    <desc lang="en">'S1/E18 of 22'. Tension, tears, inspiration, the long-awaited stories you thought you knew. Unfiltered and uncensored, the show digs into the depths of the heart. Hard-hitting conversations that unpack raw societal ills.</desc>
     <category lang="en">Shows</category>
     <category lang="en">Talk</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S1E18</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Music Special</title>
-    <sub-title lang="en">Music Special</sub-title>
-    <desc lang="en">'S2/E10 of 53 - Music Special'. Musical performances by various artists.</desc>
-    <category lang="en">Music</category>
-    <category lang="en">Concerts</category>
-    <category lang="en">Hits</category>
-    <category lang="en">Pop</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
-    <episode-num system="onscreen">S2E10</episode-num>
+  <programme start="20261223115900 +0000" stop="20261223122900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Unpacked with Relebogile</title>
+    <desc lang="en">'S1/E19 of 22'. Tension, tears, inspiration, the long-awaited stories you thought you knew. Unfiltered and uncensored, the show digs into the depths of the heart. Hard-hitting conversations that unpack raw societal ills.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Talk</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S1E19</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Deal or No Deal Celebrity SA</title>
-    <desc lang="en">'S3/E28'. Celebrity version of the game show that sees only Mzansi's A-listers in the hot seat. However, they don't play for themselves but for charities close to their hearts.</desc>
+  <programme start="20261223122900 +0000" stop="20261223125900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Justice For The People...</title>
+    <desc lang="en">'Justice For The People with Judge Milian. S1/E30 of 70'. Judge Marilyn Milian presides over small-claims court arbitrations.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Reality</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S1E30</episode-num>
+    <rating system="ZA">
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20261223125900 +0000" stop="20261223132900 +0000" channel="SABC2.za@SD">
+    <title lang="en">The Magical Room Of Mimo &amp; Bobo</title>
+    <desc lang="en">'E77 of 130'. Mimo the panda bear and his loyal friend Bobo the monkey discover the world through a series of fun adventures. Learn colours, first words, songs, and counting with these videos for babies.</desc>
+    <category lang="en">Kids</category>
+    <category lang="en">Animated</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">E77</episode-num>
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223132900 +0000" stop="20261223135900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Dragon Ball Super</title>
+    <desc lang="en">'S1/E35 of 131'. Six months after the defeat of Majin Buu, The mighty Saiyan Son Goku continues his quest to become stronger.</desc>
+    <category lang="en">Kids</category>
+    <category lang="en">Action</category>
+    <category lang="en">Animated</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/203127_dragonballsuper_s1ep1.jpg" />
+    <episode-num system="onscreen">S1E35</episode-num>
+    <rating system="ZA">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223135900 +0000" stop="20261223142900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Our Space</title>
+    <desc lang="en">'S2/E70 of 104'. An emotionally charged, interactive daily vodcast series that unpacks the most pressing issues affecting Generation Alpha. Designed as a safe, expressive space for young voice.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Talk</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/382335_OUR_SPACE_FAMILY_2023.jpg" />
+    <episode-num system="onscreen">S2E70</episode-num>
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223142900 +0000" stop="20261223153000 +0000" channel="SABC2.za@SD">
+    <title lang="en">Eintlek Let's Connect</title>
+    <desc lang="en">'S1/E31 of 113'. This bold new talk show hosted by renowned media personalities Penny Lebyane and Fran-Rico Lucas brings honest and relevant conversations to the fore, featuring influential voices.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Talk</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S1E31</episode-num>
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223153000 +0000" stop="20261223155900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Venda/Tsonga News</title>
+    <desc lang="en">'E187 of 365'. Daily actuality news reports from around the world and locally in Venda/Tsonga.</desc>
+    <category lang="en">Actuality</category>
+    <category lang="en">News</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">E187</episode-num>
+    <rating system="ZA">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223155900 +0000" stop="20261223163000 +0000" channel="SABC2.za@SD">
+    <title lang="en">Perfect Love</title>
+    <desc lang="en">'S1/E40 of 60'. Love and its different manifestations, told through little Marcelino in search of his biggest dream: to meet his mother.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Soap</category>
+    <category lang="en">Drama</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S1E40</episode-num>
+    <rating system="ZA">
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="SABC2.za@SD">
+    <title lang="en">Nuus</title>
+    <desc lang="en">'E267 of 365'. Daily actuality news reports from around the world and locally in Afrikaans.</desc>
+    <category lang="en">Actuality</category>
+    <category lang="en">News</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">E267</episode-num>
+    <rating system="ZA">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223172900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Paradys</title>
+    <desc lang="en">'S1/E218 of 260'. A multi-generational family story centred on a once-promised 'Coloured paradise' that never materialised. We explore legacy, belonging, and unresolved dreams with emotional depth and authenticity.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S1E218</episode-num>
+    <rating system="ZA">
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20261223172900 +0000" stop="20261223175900 +0000" channel="SABC2.za@SD">
+    <title lang="en">Deal Or No Deal SA</title>
+    <desc lang="en">'S4/E133 of 260'. Contestants choose from 20 sealed boxes or briefcases containing cash amounts ranging from R1 up to R250 000, testing their intuition against a mysterious 'Banker'.</desc>
     <category lang="en">Shows</category>
     <category lang="en">Game Show</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
-    <episode-num system="onscreen">S3E28</episode-num>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/235312_deal_or_no_deal_sa.jpg" />
+    <episode-num system="onscreen">S4E133</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>Family</value>
     </rating>
   </programme>
-  <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Top Billing</title>
-    <desc lang="en">'E34 of 48'. An entertainment and lifestyle television program, famously known for the tagline 'The good life'. The show explores premium travel destinations, luxury architecture, fashion, cuisine, and inspiring local success stories.</desc>
+  <programme start="20261223175900 +0000" stop="20261223183000 +0000" channel="SABC2.za@SD">
+    <title lang="en">Funny You Should Ask</title>
+    <desc lang="en">'E17 of 60'. Featuring a panel of professional stand-up comics who interact with contestants for cash and prizes.</desc>
     <category lang="en">Shows</category>
-    <category lang="en">Lifestyle</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
-    <episode-num system="onscreen">E34</episode-num>
+    <category lang="en">Game Show</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/279061_FunnyYouShouldAsk.jpg" />
+    <episode-num system="onscreen">E17</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>13</value>
     </rating>
   </programme>
-  <programme start="20261220120000 +0000" stop="20261220150000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Simmba</title>
-    <desc lang="en">Simmba enjoys all the perks of being an amoral and unethical police officer until a life-changing event forces him to choose the righteous path.</desc>
-    <category lang="en">Movies</category>
-    <category lang="en">Action</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
-    <episode-num system="onscreen">E1</episode-num>
+  <programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="SABC2.za@SD">
+    <title lang="en">Sesotho/Setswana/Sepedi News</title>
+    <desc lang="en">'E267 of 365'. Daily news reports from around the world and locally in Sotho or Setswana.</desc>
+    <category lang="en">Actuality</category>
+    <category lang="en">News</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">E267</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="SABC3.za@SD">
-    <title lang="en">CAF Champions League Build Up</title>
-    <desc lang="en">Build-up to a CAF Champions League match.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Football</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+  <programme start="20261223190000 +0000" stop="20261223190500 +0000" channel="SABC2.za@SD">
+    <title lang="en">Live Lotto Draw</title>
+    <desc lang="en">'E59 of 208'. Catch all the excitement as South Africa's next lottery jackpot winner is revealed Live. Tune in for the chance to see if you are the lucky winner.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Game Show</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/784655_Live_Lotto_Draw_2026.jpg" />
+    <episode-num system="onscreen">E59</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>Family</value>
     </rating>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="SABC3.za@SD">
-    <title lang="en">2026 CAF Champions League</title>
-    <desc lang="en">South Africa's Orlando Pirates travel to Cameroon to face Colombe Sportive in a crucial 2026/27 CAF Champions League Group C showdown.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Football</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
-    <episode-num system="onscreen">E24</episode-num>
+  <programme start="20261223190500 +0000" stop="20261223193400 +0000" channel="SABC2.za@SD">
+    <title lang="en">Amalanga Awafani</title>
+    <desc lang="en">'S2/E153 of 260'. A young woman faces a nerve-racking test, while a man trying to rebuild his life begins to feel trapped by his brother's good intentions.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Telenovela</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212291_1.jpg" />
+    <episode-num system="onscreen">S2E153</episode-num>
     <rating system="ZA">
-      <value>16</value>
+      <value>13</value>
     </rating>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261220195900 +0000" channel="SABC3.za@SD">
-    <title lang="en">Despicable Me 3</title>
-    <desc lang="en">Gru meets his long-lost twin brother Dru, after getting fired from the Anti-Villain League. However, the siblings find themselves at loggerheads with a child actor-turned-villain.</desc>
-    <category lang="en">Movies</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animated</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/230062_despicableme3.jpg" />
-    <rating system="ZA">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261220195900 +0000" stop="20261220220000 +0000" channel="SABC3.za@SD">
-    <title lang="en">DW News</title>
-    <desc lang="en">Detailed explanations, expert analysis and full coverage from the worlds of politics, business, sports and culture. Stories you won't see elsewhere. Fascinating insights beyond the headlines.</desc>
+  <programme start="20261223193400 +0000" stop="20261223200300 +0000" channel="SABC2.za@SD">
+    <title lang="en">Ngula Ya Vutivi/Zwa Maramani</title>
+    <sub-title lang="en">Ngula Ya Vutivi/zwa Maramani 2026/2027</sub-title>
+    <desc lang="en">'E38 of 52 - Ngula Ya Vutivi/zwa Maramani 2026/2027'. In-depth information on stories making headlines. The shows encourage people to interact directly via phone, email and social media.</desc>
     <category lang="en">Actuality</category>
     <category lang="en">Current Affairs</category>
     <category lang="en">News</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347754_DWNews.jpg" />
-    <episode-num system="onscreen">E71</episode-num>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/82894_sydney_baloi.jpg" />
+    <episode-num system="onscreen">E38</episode-num>
+    <rating system="ZA">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223200300 +0000" stop="20261223220000 +0000" channel="SABC2.za@SD">
+    <title lang="en">The Wedding Ringer</title>
+    <desc lang="en">A socially awkward groom-to-be hires a guy he's never met to be the best man at his forthcoming wedding.</desc>
+    <credits>
+      <actor>Gad</actor>
+      <actor>Josh</actor>
+      <actor>Hart</actor>
+      <actor>Kevin</actor>
+    </credits>
+    <category lang="en">Movies</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romance</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/218467_theweddingringer.jpg" />
     <rating system="ZA">
       <value>16</value>
     </rating>
@@ -2279,17 +2156,17 @@
     </rating>
   </programme>
   <programme start="20261221153000 +0000" stop="20261221160000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Arts Unveiled</title>
-    <desc lang="en">'E8 of 365'. Arts Unveiled dives deep into the international creative scene, uncovering new ideas and explaining cultural phenomenona that shape our history, present and future.</desc>
+    <title lang="en">Eco India</title>
+    <desc lang="en">'E10 of 365'. Dive into the heart of the Indian subcontinent with Eco India. DW brings you stories focusing on environmental protection, sustainable practices, and technological solutions.</desc>
     <category lang="en">Actuality</category>
-    <category lang="en">Magazine</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347746_ArtsUnveiled.jpg" />
-    <episode-num system="onscreen">E8</episode-num>
+    <category lang="en">Conservation</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347755_EcoIndia.jpg" />
+    <episode-num system="onscreen">E10</episode-num>
     <rating system="ZA">
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="SABC3.za@SD">
+  <programme start="20261221160000 +0000" stop="20261221165900 +0000" channel="SABC3.za@SD">
     <title lang="en">Life Lessons With Somizi</title>
     <desc lang="en">'E7 of 13'. Thought-provoking and heartfelt conversations that delve into the human experience, exploring themes of resilience, love, personal growth, success, loss, and self-discovery through honest stories and meaningful reflections.</desc>
     <category lang="en">Shows</category>
@@ -2300,7 +2177,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="SABC3.za@SD">
+  <programme start="20261221165900 +0000" stop="20261221175900 +0000" channel="SABC3.za@SD">
     <title lang="en">Ask A Man</title>
     <desc lang="en">'S1/E7'. Adapted from Metro FM's long-running radio feature, the TV show unpacks real-life relationship dilemmas, dating struggles, heartbreak, marriage issues, and modern-day social questions.</desc>
     <category lang="en">Shows</category>
@@ -2311,34 +2188,35 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261221180000 +0000" stop="20261221183000 +0000" channel="SABC3.za@SD">
+  <programme start="20261221175900 +0000" stop="20261221183000 +0000" channel="SABC3.za@SD">
     <title lang="en">News @ 20:00</title>
-    <desc lang="en">'E181 of 260'. SABC3's daily news bulletin covers the latest breaking news locally and internationally. From political topics, sports, human interest stories and daily weather updates.</desc>
+    <desc lang="en">'E180 of 260'. SABC3's daily news bulletin covers the latest breaking news locally and internationally. From political topics, sports, human interest stories and daily weather updates.</desc>
     <category lang="en">Actuality</category>
     <category lang="en">Current Affairs</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
-    <episode-num system="onscreen">E181</episode-num>
+    <episode-num system="onscreen">E180</episode-num>
     <rating system="ZA">
       <value>16</value>
     </rating>
   </programme>
   <programme start="20261221183000 +0000" stop="20261221193000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Joanna Lumley's Trans-Siberian...</title>
-    <desc lang="en">'Joanna Lumley's Trans-Siberian Adventure. E1 of 3'. Joanna Lumley takes a trip on the Trans-Siberian Express, a trip from Hong Kong to Moscow.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Travel</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/239239_joannalumleystrans-siberianadventure_s1ep2.jpg" />
-    <episode-num system="onscreen">E1</episode-num>
+    <title lang="en">Father Brown</title>
+    <desc lang="en">'E9 of 10'. In the early 1950s, Father Brown, a Roman Catholic priest based in the fictional Cotswold village of Kembleford, uses his distinctive skills to solve various crimes.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/417617_Father_Brown.jpg" />
+    <episode-num system="onscreen">E9</episode-num>
     <rating system="ZA">
       <value>16</value>
     </rating>
   </programme>
   <programme start="20261221193000 +0000" stop="20261221203000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Top Gear:The Worst Car in History</title>
+    <title lang="en">Top Gear: The Worst Car in History</title>
     <desc lang="en">'E1 of 2'. Everyone has an opinion on bad cars, but now it's our turn. We set out to expose the worst car ever made, naming and shaming the biggest automotive failure from a manufacturer that should have known better.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Talk</category>
+    <category lang="en">Actuality</category>
+    <category lang="en">Motoring</category>
+    <category lang="en">Documentary</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
     <episode-num system="onscreen">E1</episode-num>
     <rating system="ZA">
@@ -2346,23 +2224,23 @@
     </rating>
   </programme>
   <programme start="20261221203000 +0000" stop="20261221213000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Premier League Preview</title>
-    <desc lang="en">Catch all the action in this official Premier League match week review! Enjoy back-to-back highlights of all 10 fixtures, featuring every goal, key match moment and post-match manager interview.</desc>
+    <title lang="en">Bundesliga Review Show</title>
+    <desc lang="en">'E14 of 34'. The Bundesliga Review 2026/27 recaps the latest German football matchweek, breaking down every goal, tactical highlight, and league storyline.</desc>
     <category lang="en">Sport</category>
     <category lang="en">Football</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
-    <episode-num system="onscreen">E15</episode-num>
+    <episode-num system="onscreen">E14</episode-num>
     <rating system="ZA">
       <value>16</value>
     </rating>
   </programme>
   <programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Arts Unveiled</title>
-    <desc lang="en">'E8 of 365'. Arts Unveiled dives deep into the international creative scene, uncovering new ideas and explaining cultural phenomenona that shape our history, present and future.</desc>
+    <title lang="en">Eco India</title>
+    <desc lang="en">'E10 of 365'. Dive into the heart of the Indian subcontinent with Eco India. DW brings you stories focusing on environmental protection, sustainable practices, and technological solutions.</desc>
     <category lang="en">Actuality</category>
-    <category lang="en">Magazine</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347746_ArtsUnveiled.jpg" />
-    <episode-num system="onscreen">E8</episode-num>
+    <category lang="en">Conservation</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347755_EcoIndia.jpg" />
+    <episode-num system="onscreen">E10</episode-num>
     <rating system="ZA">
       <value>16</value>
     </rating>
@@ -2413,7 +2291,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261222073000 +0000" stop="20261222083000 +0000" channel="SABC3.za@SD">
+  <programme start="20261222073000 +0000" stop="20261222082900 +0000" channel="SABC3.za@SD">
     <title lang="en">Noot Vir Noot</title>
     <desc lang="en">'E14 of 22'. Noot vir Noot is a game show which is hosted by Emo Adams. In this fun-filled show, contestants battle it out against one another by putting their music knowledge to the test.</desc>
     <category lang="en">Shows</category>
@@ -2424,7 +2302,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261222083000 +0000" stop="20261222093000 +0000" channel="SABC3.za@SD">
+  <programme start="20261222082900 +0000" stop="20261222092900 +0000" channel="SABC3.za@SD">
     <title lang="en">Crazy About You</title>
     <desc lang="en">'E46 of 100'. Viola and Luma, born the same day, meet years later in Angra dos Reis, coincidence unites them, blurring the line between their lives.</desc>
     <category lang="en">Series</category>
@@ -2436,7 +2314,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261222093000 +0000" stop="20261222100000 +0000" channel="SABC3.za@SD">
+  <programme start="20261222092900 +0000" stop="20261222100000 +0000" channel="SABC3.za@SD">
     <title lang="en">Paradys</title>
     <desc lang="en">'S1/E209'. A multi-generational family story centred on a once-promised 'Coloured paradise' that never materialised. We explore legacy, belonging, and unresolved dreams with emotional depth and authenticity.</desc>
     <category lang="en">Series</category>
@@ -2537,7 +2415,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="SABC3.za@SD">
+  <programme start="20261222170000 +0000" stop="20261222175900 +0000" channel="SABC3.za@SD">
     <title lang="en">Around The World in 80 Days</title>
     <desc lang="en">'S1/E8'. Phileas Fogg, an adventurer, hopes to travel the entirety of the world and return to the starting point within a time period of merely 80 days.</desc>
     <category lang="en">Actuality</category>
@@ -2548,11 +2426,10 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261222180000 +0000" stop="20261222183000 +0000" channel="SABC3.za@SD">
+  <programme start="20261222175900 +0000" stop="20261222183000 +0000" channel="SABC3.za@SD">
     <title lang="en">News @ 20:00</title>
     <desc lang="en">'E182 of 260'. SABC3's daily news bulletin covers the latest breaking news locally and internationally. From political topics, sports, human interest stories and daily weather updates.</desc>
     <category lang="en">Actuality</category>
-    <category lang="en">News</category>
     <category lang="en">Current Affairs</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
     <episode-num system="onscreen">E182</episode-num>
@@ -2561,22 +2438,23 @@
     </rating>
   </programme>
   <programme start="20261222183000 +0000" stop="20261222193000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Joanna Lumley's Trans-Siberian...</title>
-    <desc lang="en">'Joanna Lumley's Trans-Siberian Adventure. E2 of 3'. Joanna Lumley takes a trip on the Trans-Siberian Express, a trip from Hong Kong to Moscow.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Travel</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/239239_joannalumleystrans-siberianadventure_s1ep2.jpg" />
-    <episode-num system="onscreen">E2</episode-num>
+    <title lang="en">Father Brown</title>
+    <desc lang="en">'E10 of 10'. In the early 1950s, Father Brown, a Roman Catholic priest based in the fictional Cotswold village of Kembleford, uses his distinctive skills to solve various crimes.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/417617_Father_Brown.jpg" />
+    <episode-num system="onscreen">E10</episode-num>
     <rating system="ZA">
       <value>16</value>
     </rating>
   </programme>
   <programme start="20261222193000 +0000" stop="20261222203000 +0000" channel="SABC3.za@SD">
-    <title lang="en">Top Gear:The Worst Car in History</title>
+    <title lang="en">Top Gear: The Worst Car in History</title>
     <desc lang="en">'E2 of 2'. Everyone has an opinion on bad cars. Now it's our turn. We name and shame the worst car ever made by a manufacturer that should have known better, and reveal a surprise fate for our ultimate automotive loser.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Talk</category>
+    <category lang="en">Actuality</category>
+    <category lang="en">Motoring</category>
+    <category lang="en">Documentary</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
     <episode-num system="onscreen">E2</episode-num>
     <rating system="ZA">
@@ -2605,168 +2483,254 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">The Full View</title>
-    <desc lang="en">Full View makes sense of all the news of the day. The show also features 30 minutes of market sense in-depth.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/246905_FullView.jpg" />
+  <programme start="20261222220000 +0000" stop="20261222235900 +0000" channel="SABC3.za@SD">
+    <title lang="en">LFCTV</title>
+    <desc lang="en">'E41 of 49'. Watch it all with LFCTV GO, the home of Liverpool FC's official on-demand and live video service. Full and edited highlights of all men's matches.</desc>
+    <category lang="en">Sport</category>
+    <category lang="en">Football</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">E41</episode-num>
     <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">The Full View</title>
-    <desc lang="en">Full View makes sense of all the news of the day. The show also features 30 minutes of market sense in-depth.</desc>
-    <category lang="en">Shows</category>
+  <programme start="20261222235900 +0000" stop="20261223033000 +0000" channel="SABC3.za@SD">
+    <title lang="en">DW News</title>
+    <desc lang="en">Detailed explanations, expert analysis and full coverage from the worlds of politics, business, sports and culture. Stories you won't see elsewhere. Fascinating insights beyond the headlines.</desc>
+    <category lang="en">Actuality</category>
     <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/246905_FullView.jpg" />
+    <category lang="en">News</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347754_DWNews.jpg" />
+    <episode-num system="onscreen">E73</episode-num>
     <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">The Late Edition</title>
-    <desc lang="en">A 360 degree view of all the stories that made headlines through packages, features, and interviews.</desc>
+  <programme start="20261223033000 +0000" stop="20261223035900 +0000" channel="SABC3.za@SD">
+    <title lang="en">The Big Screen</title>
+    <desc lang="en">'S3/E2'. A weekly box office rundown showcasing the latest local and international movie releases.</desc>
     <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347703_The Late Edition.jpg" />
+    <category lang="en">Showbiz</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">S3E2</episode-num>
     <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220020000 +0000" stop="20261220030000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">Trendz Live</title>
-    <desc lang="en">Trendz Live is a weekly magazine programme focusing on travel, lifestyle and arts and culture.</desc>
+  <programme start="20261223035900 +0000" stop="20261223070000 +0000" channel="SABC3.za@SD">
+    <title lang="en">Expresso</title>
+    <desc lang="en">'S17/E83'. An informative and current show that brings you: news, weather, kids' entertainment and fashion and beauty advice.</desc>
+    <category lang="en">Actuality</category>
+    <category lang="en">Magazine</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">S17E83</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="SABC3.za@SD">
+    <title lang="en">Eena Meena Deeka</title>
+    <desc lang="en">'S1/E38'. Eena, Meena and Deeka, three chicks, are very resourceful and wreak havoc everywhere they go. However, they have to constantly evade and outsmart Foxie, a cunning and hungry fox who wants to eat them.</desc>
+    <category lang="en">Kids</category>
+    <category lang="en">Adventure</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">S1E38</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223073000 +0000" stop="20261223083000 +0000" channel="SABC3.za@SD">
+    <title lang="en">Noot Vir Noot</title>
+    <desc lang="en">'E15 of 22'. Noot vir Noot is a game show which is hosted by Emo Adams. In this fun-filled show, contestants battle it out against one another by putting their music knowledge to the test.</desc>
     <category lang="en">Shows</category>
+    <category lang="en">Game Show</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">E15</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223083000 +0000" stop="20261223093000 +0000" channel="SABC3.za@SD">
+    <title lang="en">Crazy About You</title>
+    <desc lang="en">'E47 of 100'. Viola and Luma, born the same day, meet years later in Angra dos Reis, coincidence unites them, blurring the line between their lives.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romance</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/358470_Crazy_About_You_2019.jpg" />
+    <episode-num system="onscreen">E47</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="SABC3.za@SD">
+    <title lang="en">Paradys</title>
+    <desc lang="en">'S1/E210'. A multi-generational family story centred on a once-promised 'Coloured paradise' that never materialised. We explore legacy, belonging, and unresolved dreams with emotional depth and authenticity.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">S1E210</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223105900 +0000" channel="SABC3.za@SD">
+    <title lang="en">Baywatch</title>
+    <desc lang="en">'E2 of 22'. An award-winning and one of the most watched TV series in history - the beautiful lifeguards and explosive action contribute to its scorching success.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/16749_baywatch_generic.jpg" />
+    <episode-num system="onscreen">E2</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223105900 +0000" stop="20261223120000 +0000" channel="SABC3.za@SD">
+    <title lang="en">On Point</title>
+    <desc lang="en">'E190 of 260'. On Point follows the development of the general news of the day in-depth, where the show informs viewers of the further developments in the stories.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/692927_On Point.jpg" />
+    <episode-num system="onscreen">E190</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="SABC3.za@SD">
+    <title lang="en">South African Serial</title>
+    <desc lang="en">'S1/E4'. A series of self-contained stories, each recounting a murderous scene, as seen from the chilling viewpoint of the killer. Explore the inner workings of a criminal's brain, revealing humanity at its darkest.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Crime</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">S1E4</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="SABC3.za@SD">
+    <title lang="en">Game Zone</title>
+    <desc lang="en">'S3/E12'. Get the latest news, reviews, and content on console, PC, and mobile gaming, plus tech reviews, right here on Game Zone.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Game Show</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">S3E12</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223133000 +0000" stop="20261223143000 +0000" channel="SABC3.za@SD">
+    <title lang="en">The Insider SA</title>
+    <desc lang="en">'E6 of 18'. Get the latest celebrity and entertainment news. The Insider tackles the trending celebrity stories of the day, exclusive interviews and in-depth reporting.</desc>
+    <category lang="en">Actuality</category>
+    <category lang="en">Shows</category>
+    <category lang="en">Lifestyle</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">E6</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223143000 +0000" stop="20261223152900 +0000" channel="SABC3.za@SD">
+    <title lang="en">Crazy About You</title>
+    <desc lang="en">'E48 of 100'. Viola and Luma, born the same day, meet years later in Angra dos Reis, coincidence unites them, blurring the line between their lives.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romance</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/358470_Crazy_About_You_2019.jpg" />
+    <episode-num system="onscreen">E48</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223152900 +0000" stop="20261223155900 +0000" channel="SABC3.za@SD">
+    <title lang="en">AfriMaxx</title>
+    <desc lang="en">'E12 of 365'. Featuring your weekly gateway into Africa's vibrant lifestyle and creative scene. From fashion, design and architecture to art, food, and travel, the show uncovers the innovation shaping modern African culture.</desc>
     <category lang="en">Actuality</category>
     <category lang="en">Lifestyle</category>
-    <category lang="en">Magazine</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/275383_TrendzLive.jpg" />
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/283284_Afrimaxx.jpg" />
+    <episode-num system="onscreen">E12</episode-num>
     <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">TRC Inquiry</title>
-    <desc lang="en">The show focuses on the TRC Cases Inquiry, chaired by retired Constitutional Court Judge Sisi Khampepe, which investigated allegations of efforts to delay and frustrate the investigation and prosecution of apartheid-era crimes.</desc>
+  <programme start="20261223155900 +0000" stop="20261223165900 +0000" channel="SABC3.za@SD">
+    <title lang="en">Master Chef's Chanel Brink</title>
+    <desc lang="en">'E1 of 1'. Chanel Brink is a Johannesburg-based food content creator, baker, and second runner-up on Season 5 of MasterChef South Africa (2024).</desc>
+    <category lang="en">Actuality</category>
+    <category lang="en">Cuisine</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">E1</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223165900 +0000" stop="20261223175900 +0000" channel="SABC3.za@SD">
+    <title lang="en">Case In Point</title>
+    <desc lang="en">'E32 of 52'. In a country driven by legal drama, this show brings clarity. We unpack the details of major cases, revisit unsolved cold cases, and explore the justice system.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">E32</episode-num>
+    <rating system="ZA">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261223175900 +0000" stop="20261223183000 +0000" channel="SABC3.za@SD">
+    <title lang="en">News @ 20:00</title>
+    <desc lang="en">'E183 of 260'. SABC3's daily news bulletin covers the latest breaking news locally and internationally. From political topics, sports, human interest stories and daily weather updates.</desc>
     <category lang="en">Actuality</category>
     <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212287_1.jpg" />
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241171_SABC3 Holding Slides.png" />
+    <episode-num system="onscreen">E183</episode-num>
     <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">Unwrap Africa</title>
-    <desc lang="en">A mix of topical news, cultural highlights and uplifting stories, with a special focus on groundbreaking technological achievements and success stories through live links to different countries and regions.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Current Affairs</category>
-    <category lang="en">News</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/438724_Unwrap_Africa.jpg" />
+  <programme start="20261223183000 +0000" stop="20261223193000 +0000" channel="SABC3.za@SD">
+    <title lang="en">Father Brown</title>
+    <sub-title lang="en">The Tree of Truth</sub-title>
+    <desc lang="en">'S6/E1 of 10 - The Tree of Truth'. In the early 1950s, Father Brown, a Roman Catholic priest based in the fictional Cotswold village of Kembleford, uses his distinctive skills to solve various crimes.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/389466_Father_Brown_S6.jpg" />
+    <episode-num system="onscreen">S6E1</episode-num>
     <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220040000 +0000" stop="20261220070000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">Morning Live</title>
-    <desc lang="en">This show carries the diary for the day, market sense, general news, crime and courts issues, political issues, sports news, live weather and traffic reports.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/82884_leanne_082ap.jpg" />
+  <programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="SABC3.za@SD">
+    <title lang="en">Ghost Stories: The Dead Room</title>
+    <desc lang="en">'E1 of 1'. Long-running radio horror series and its veteran presenter Aubrey Judd discovers that all is not quiet in the eerie radio studio and that elements of his own past are not as dead and buried as he perhaps hoped.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/449166_Ghost_Stories_The_Dead_Room.jpg" />
+    <episode-num system="onscreen">E1</episode-num>
     <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220070000 +0000" stop="20261220100000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">The Agenda</title>
-    <desc lang="en">Delve into thought-provoking discussions on The Agenda, where pressing societal issues are tackled through insightful interviews and in-depth conversations.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/307536_TheAgenda.jpg" />
+  <programme start="20261223200000 +0000" stop="20261223203400 +0000" channel="SABC3.za@SD">
+    <title lang="en">Ghost Stories: Martin's Close</title>
+    <desc lang="en">Adaptation of a ghost story by MR James. 1684. John Martin is on trial for his life. Facing him, the infamous 'hanging judge' George Jeffreys. However, this is not a cut-and-dried murder case.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/449165_Ghost_Stories_Martins_Close.jpg" />
+    <episode-num system="onscreen">E1</episode-num>
     <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
-  <programme start="20261220100000 +0000" stop="20261220130000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">The Week Ahead</title>
-    <desc lang="en">There's nothing like entering a new week, knowing exactly what to expect on the news front and the world around you. Join us for a snapshot of what's likely to make headlines in the week ahead.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/241241_TheWeekAhead.jpg" />
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220150000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">SA Today</title>
-    <desc lang="en">SA Today is issue-driven and covers regional topical issues in an interview format. Invited guests give more depth on big provincial and regional stories that can be an issue of national importance. It also includes general news.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/246906_SAToday.jpg" />
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">The Full View</title>
-    <desc lang="en">Full View makes sense of all the news of the day. The show also features 30 minutes of market sense in-depth.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/246905_FullView.jpg" />
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">It's Topical</title>
-    <desc lang="en">Viewers get to air their opinions on the big stories of the day or week. It's Topical gives you a sense of the nation's mood. Digital, pacy, interactive and engaging journalism brought to the TV screen.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/275385_ItsTopical.jpg" />
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">Unwrap Africa</title>
-    <desc lang="en">A mix of topical news, cultural highlights and uplifting stories, with a special focus on groundbreaking technological achievements and success stories through live links to different countries and regions.</desc>
+  <programme start="20261223203400 +0000" stop="20261223220000 +0000" channel="SABC3.za@SD">
+    <title lang="en">DW News</title>
+    <desc lang="en">Detailed explanations, expert analysis and full coverage from the worlds of politics, business, sports and culture. Stories you won't see elsewhere. Fascinating insights beyond the headlines.</desc>
     <category lang="en">Actuality</category>
     <category lang="en">Current Affairs</category>
     <category lang="en">News</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/438724_Unwrap_Africa.jpg" />
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347754_DWNews.jpg" />
+    <episode-num system="onscreen">E74</episode-num>
     <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">TRC Inquiry</title>
-    <desc lang="en">The show focuses on the TRC Cases Inquiry, chaired by retired Constitutional Court Judge Sisi Khampepe, which investigated allegations of efforts to delay and frustrate the investigation and prosecution of apartheid-era crimes.</desc>
-    <category lang="en">Actuality</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/212287_1.jpg" />
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">The Late Edition</title>
-    <desc lang="en">A 360 degree view of all the stories that made headlines through packages, features, and interviews.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347703_The Late Edition.jpg" />
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="SABCNews.za@SD">
-    <title lang="en">The Full View</title>
-    <desc lang="en">Full View makes sense of all the news of the day. The show also features 30 minutes of market sense in-depth.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Current Affairs</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/246905_FullView.jpg" />
-    <rating system="ZA">
-      <value>Family</value>
+      <value>16</value>
     </rating>
   </programme>
   <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="SABCNews.za@SD">
@@ -2995,6 +2959,128 @@
     </rating>
   </programme>
   <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">The Full View</title>
+    <desc lang="en">Full View makes sense of all the news of the day. The show also features 30 minutes of market sense in-depth.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/246905_FullView.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261223000000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">The Full View</title>
+    <desc lang="en">Full View makes sense of all the news of the day. The show also features 30 minutes of market sense in-depth.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/246905_FullView.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223020000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">The Late Edition</title>
+    <desc lang="en">A 360 degree view of all the stories that made headlines through packages, features, and interviews.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347703_The Late Edition.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">It's Topical</title>
+    <desc lang="en">Viewers get to air their opinions on the big stories of the day or week. It's Topical gives you a sense of the nation's mood. Digital, pacy, interactive and engaging journalism brought to the TV screen.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/275385_ItsTopical.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223023000 +0000" stop="20261223033000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">Trendz Travel</title>
+    <desc lang="en">We focus on the sights and scenery and celebrate experiences and locations in South Africa, Africa and abroad.</desc>
+    <category lang="en">Actuality</category>
+    <category lang="en">Lifestyle</category>
+    <category lang="en">Travel</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/418396_Trendz Travel.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223070000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">Morning Live</title>
+    <desc lang="en">This show carries the diary for the day, market sense, general news, crime and courts issues, political issues, sports news, live weather and traffic reports.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/82884_leanne_082ap.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223110000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">The Agenda</title>
+    <desc lang="en">Delve into thought-provoking discussions on The Agenda, where pressing societal issues are tackled through insightful interviews and in-depth conversations.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/307536_TheAgenda.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">The Business Agenda</title>
+    <desc lang="en">Your daily destination for business news. We look into the headlines moving the markets, analyze local and international indicators, and dissect the latest company results to give you the complete financial picture.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/743460_THE BUSINESS AGENDA 2.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223150000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">SA Today</title>
+    <desc lang="en">SA Today is issue-driven and covers regional topical issues in an interview format. Invited guests give more depth on big provincial and regional stories that can be an issue of national importance. It also includes general news.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/246906_SAToday.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223183000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">The Full View</title>
+    <desc lang="en">Full View makes sense of all the news of the day. The show also features 30 minutes of market sense in-depth.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/246905_FullView.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">Cutting Edge</title>
+    <desc lang="en">Uncover the stories of ordinary South African youth. Stories are produced for Africans, by Africans, in African languages.</desc>
+    <category lang="en">Actuality</category>
+    <category lang="en">Magazine</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/411126_Cutting_Edge.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="SABCNews.za@SD">
+    <title lang="en">The Late Edition</title>
+    <desc lang="en">A 360 degree view of all the stories that made headlines through packages, features, and interviews.</desc>
+    <category lang="en">Shows</category>
+    <category lang="en">Current Affairs</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/347703_The Late Edition.jpg" />
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="SABCNews.za@SD">
     <title lang="en">The Full View</title>
     <desc lang="en">Full View makes sense of all the news of the day. The show also features 30 minutes of market sense in-depth.</desc>
     <category lang="en">Shows</category>
