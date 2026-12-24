@@ -1,22 +1,22 @@
 {
   "ETVN (720p)": {
     "url": "https://origin2.afxp.telemedia.co.za/abr_kapang/enterepreneur/playlist.m3u8",
-    "fails": 14,
+    "fails": 15,
     "cfg": "https://origin2.afxp.telemedia.co.za/abr_kapang/enterepreneur/playlist.m3u8"
   },
   "SABC 1 (720p)": {
     "url": "https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8",
-    "fails": 14,
+    "fails": 15,
     "cfg": "https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8"
   },
   "SABC 2": {
     "url": "https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8",
-    "fails": 14,
+    "fails": 15,
     "cfg": "https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8"
   },
   "SABC 3 (576i)": {
     "url": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8",
-    "fails": 14,
+    "fails": 15,
     "cfg": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8"
   },
   "SABC Lehae (1080p)": {
